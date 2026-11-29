@@ -81,7 +81,7 @@
      ]
     }
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "fed-rates": {
    "label": {
@@ -89,7 +89,7 @@
     "it": "Federal Reserve"
    },
    "entries": [],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "boe-rates": {
    "label": {
@@ -120,7 +120,7 @@
      ]
     }
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "italy-budget": {
    "label": {
@@ -507,9 +507,31 @@
        "url": "https://www.ilmessaggero.it/politica/manovra_emendamenti_bocciati_quali_sono_vernice_cortei_ultime_notizie-9908576.html"
       }
      ]
+    },
+    {
+     "date": "2026-11-29",
+     "story_id": "s7098b510de",
+     "headline": {
+      "en": "Research contract workers write to President Mattarella and occupy CNR headquarters",
+      "it": "Precari della ricerca scrivono a Mattarella e occupano la sede del CNR"
+     },
+     "subheadline": {
+      "en": "Temporary staff fear layoffs as the budget law nears closure.",
+      "it": "I lavoratori a termine temono licenziamenti con la chiusura della legge di bilancio."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "RomaToday",
+       "url": "https://www.romatoday.it/politica/precari-ricerca-lettera-mattarella-legge-bilancio.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "uk-budget": {
    "label": {
@@ -517,7 +539,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "us-tariffs": {
    "label": {
@@ -548,7 +570,7 @@
      ]
     }
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "italy-inflation": {
    "label": {
@@ -613,7 +635,7 @@
      ]
     }
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "venice-access-fee": {
    "label": {
@@ -621,7 +643,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "venice-mose": {
    "label": {
@@ -629,7 +651,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "lux-housing": {
    "label": {
@@ -796,7 +818,7 @@
      ]
     }
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "nyc-housing": {
    "label": {
@@ -804,7 +826,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "london-transport": {
    "label": {
@@ -999,7 +1021,7 @@
      ]
     }
    ],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "milan-cortina": {
    "label": {
@@ -1007,7 +1029,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1015,7 +1037,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-11-28"
+   "checked": "2026-11-29"
   }
  }
 }
