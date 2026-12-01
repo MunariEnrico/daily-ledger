@@ -1,10 +1,10 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "state": "published",
  "run": {
-  "started_at": "2026-11-30T14:17:53Z",
-  "finished_at": "2026-11-30T14:29:50Z",
-  "seconds": 716.7,
+  "started_at": "2026-12-01T21:52:51Z",
+  "finished_at": "2026-12-01T22:03:07Z",
+  "seconds": 616.1,
   "sources": {
    "checked": 209,
    "ok": 175,
@@ -82,44 +82,45 @@
    }
   },
   "items": {
-   "retrieved": 6149,
-   "fresh": 2235,
+   "retrieved": 6380,
+   "fresh": 2758,
    "dropped": {
-    "low_value": 25,
-    "too_old": 3854,
+    "low_value": 29,
+    "too_old": 3546,
     "date_missing": 13,
-    "opinion": 12
+    "opinion": 12,
+    "date_ambiguous": 12
    },
    "calendar": 10
   },
   "lookback_hours": 30,
-  "clusters": 1559,
-  "candidates_planned": 192,
-  "candidates_with_evidence": 192,
+  "clusters": 1972,
+  "candidates_planned": 190,
+  "candidates_with_evidence": 190,
   "stories": {
-   "articles": 18,
-   "briefs": 174,
+   "articles": 14,
+   "briefs": 176,
    "analyses": 0
   },
   "verification": {
-   "drafts": 27,
-   "published_articles": 18,
-   "fallback_briefs": 174,
-   "repairs": 21,
-   "language_regenerations": 3,
-   "unsupported_claims_detected": 133,
-   "unsupported_claims_blocked": 37,
+   "drafts": 29,
+   "published_articles": 14,
+   "fallback_briefs": 176,
+   "repairs": 25,
+   "language_regenerations": 1,
+   "unsupported_claims_detected": 125,
+   "unsupported_claims_blocked": 62,
    "attribution_failures": 4,
-   "numerical_inconsistencies": 35,
-   "validation_failures": 33,
+   "numerical_inconsistencies": 42,
+   "validation_failures": 39,
    "llm_errors": 0
   },
   "llm": {
    "calls": 140,
-   "failures": 13,
+   "failures": 15,
    "by_model": {
     "groq:openai/gpt-oss-120b": 38,
-    "groq:openai/gpt-oss-20b": 13
+    "groq:openai/gpt-oss-20b": 15
    },
    "circuit_open": false,
    "providers": [
@@ -146,12 +147,14 @@
    "budget": 140
   },
   "llm_status": "ok",
-  "market_status": "ok",
-  "market_errors": [],
+  "market_status": "partial",
+  "market_errors": [
+   "ust: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily… → 404 "
+  ],
   "errors": []
  },
- "updated_at": "2026-11-30T14:29:50Z",
- "last_published": "2026-11-30T14:29:50Z",
+ "updated_at": "2026-12-01T22:03:07Z",
+ "last_published": "2026-12-01T22:03:07Z",
  "late": true,
  "email": {
   "state": "disabled",
