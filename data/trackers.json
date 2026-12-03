@@ -81,7 +81,7 @@
      ]
     }
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "fed-rates": {
    "label": {
@@ -89,7 +89,7 @@
     "it": "Federal Reserve"
    },
    "entries": [],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "boe-rates": {
    "label": {
@@ -118,9 +118,47 @@
        "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026"
       }
      ]
+    },
+    {
+     "date": "2026-12-03",
+     "story_id": "s915564cc41",
+     "headline": {
+      "en": "Stepfather charged with killing 16‑year‑old girl",
+      "it": "Il patrigno accusato di uccidere la ragazza di 16 anni"
+     },
+     "subheadline": {
+      "en": "Milon Matubber faces murder trial at Old Bailey after arrest at Stansted",
+      "it": "Milon Matubber deve comparire al tribunale di Old Bailey dopo l’arresto a Stansted"
+     },
+     "next": {
+      "en": [
+       "Matubber will stand trial at the Old Bailey."
+      ],
+      "it": [
+       "Matubber dovrà comparire al tribunale di Old Bailey."
+      ]
+     },
+     "sources": [
+      {
+       "name": "BBC News · UK",
+       "url": "https://www.bbc.co.uk/news/articles/ck4gn68l4n61o"
+      },
+      {
+       "name": "The Standard · London",
+       "url": "https://www.standard.co.uk/news/crime/wania-islam-murder-newham-old-bailey-b1307321.html"
+      },
+      {
+       "name": "Daily Mail",
+       "url": "https://www.dailymail.com/news/article-16336639/Stepfather-strangled-16-year-old-stepdaughter-left-body-washing-machine-court-told.html"
+      },
+      {
+       "name": "MyLondon",
+       "url": "https://www.mylondon.news/news/east-london-news/wania-islam-murder-body-found-35000775"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "italy-budget": {
    "label": {
@@ -531,7 +569,7 @@
      ]
     }
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "uk-budget": {
    "label": {
@@ -539,7 +577,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "us-tariffs": {
    "label": {
@@ -570,7 +608,7 @@
      ]
     }
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "italy-inflation": {
    "label": {
@@ -635,7 +673,7 @@
      ]
     }
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "venice-access-fee": {
    "label": {
@@ -643,7 +681,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "venice-mose": {
    "label": {
@@ -651,7 +689,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "lux-housing": {
    "label": {
@@ -818,7 +856,7 @@
      ]
     }
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "nyc-housing": {
    "label": {
@@ -826,7 +864,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "london-transport": {
    "label": {
@@ -1019,9 +1057,35 @@
        "url": "https://www.mylondon.news/news/transport/london-underground-strikes-go-ahead-34960975"
       }
      ]
+    },
+    {
+     "date": "2026-12-03",
+     "story_id": "s6e81b69a4d",
+     "headline": {
+      "en": "TfL to seek permission for Thamesmead DLR extension",
+      "it": "TfL chiederà l’autorizzazione per l’estensione DLR a Thamesmead"
+     },
+     "subheadline": {
+      "en": "Funding announced as project moves toward construction start",
+      "it": "Annunciato il finanziamento mentre il progetto avanza verso l’avvio dei lavori"
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "The Standard · London",
+       "url": "https://www.standard.co.uk/news/transport/dlr-extension-thamesmead-funding-consultation-b1307416.html"
+      },
+      {
+       "name": "MyLondon",
+       "url": "https://www.mylondon.news/news/transport/dlr-extension-thamesmead-going-ahead-34995857"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "milan-cortina": {
    "label": {
@@ -1029,7 +1093,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1037,7 +1101,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-01"
+   "checked": "2026-12-03"
   }
  }
 }

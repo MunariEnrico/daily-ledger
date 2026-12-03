@@ -1,10 +1,10 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-03",
  "state": "published",
  "run": {
-  "started_at": "2026-12-01T21:52:51Z",
-  "finished_at": "2026-12-01T22:03:07Z",
-  "seconds": 616.1,
+  "started_at": "2026-12-03T04:05:37Z",
+  "finished_at": "2026-12-03T04:18:30Z",
+  "seconds": 772.5,
   "sources": {
    "checked": 209,
    "ok": 175,
@@ -82,45 +82,45 @@
    }
   },
   "items": {
-   "retrieved": 6380,
-   "fresh": 2758,
+   "retrieved": 6477,
+   "fresh": 2647,
    "dropped": {
-    "low_value": 29,
-    "too_old": 3546,
-    "date_missing": 13,
-    "opinion": 12,
-    "date_ambiguous": 12
+    "low_value": 23,
+    "too_old": 3736,
+    "date_ambiguous": 37,
+    "opinion": 14,
+    "date_missing": 10
    },
    "calendar": 10
   },
   "lookback_hours": 30,
-  "clusters": 1972,
-  "candidates_planned": 190,
-  "candidates_with_evidence": 190,
+  "clusters": 1924,
+  "candidates_planned": 182,
+  "candidates_with_evidence": 182,
   "stories": {
-   "articles": 14,
-   "briefs": 176,
+   "articles": 20,
+   "briefs": 162,
    "analyses": 0
   },
   "verification": {
-   "drafts": 29,
-   "published_articles": 14,
-   "fallback_briefs": 176,
-   "repairs": 25,
+   "drafts": 31,
+   "published_articles": 20,
+   "fallback_briefs": 162,
+   "repairs": 22,
    "language_regenerations": 1,
-   "unsupported_claims_detected": 125,
-   "unsupported_claims_blocked": 62,
-   "attribution_failures": 4,
-   "numerical_inconsistencies": 42,
-   "validation_failures": 39,
+   "unsupported_claims_detected": 100,
+   "unsupported_claims_blocked": 49,
+   "attribution_failures": 3,
+   "numerical_inconsistencies": 20,
+   "validation_failures": 33,
    "llm_errors": 0
   },
   "llm": {
    "calls": 140,
-   "failures": 15,
+   "failures": 12,
    "by_model": {
-    "groq:openai/gpt-oss-120b": 38,
-    "groq:openai/gpt-oss-20b": 15
+    "groq:openai/gpt-oss-120b": 41,
+    "groq:openai/gpt-oss-20b": 12
    },
    "circuit_open": false,
    "providers": [
@@ -153,9 +153,9 @@
   ],
   "errors": []
  },
- "updated_at": "2026-12-01T22:03:07Z",
- "last_published": "2026-12-01T22:03:07Z",
- "late": true,
+ "updated_at": "2026-12-03T06:57:00Z",
+ "last_published": "2026-12-03T06:57:00Z",
+ "late": false,
  "email": {
   "state": "disabled",
   "detail": "email.enabled is false in settings"
