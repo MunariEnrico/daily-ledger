@@ -81,7 +81,7 @@
      ]
     }
    ],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "fed-rates": {
    "label": {
@@ -89,7 +89,7 @@
     "it": "Federal Reserve"
    },
    "entries": [],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "boe-rates": {
    "label": {
@@ -158,7 +158,7 @@
      ]
     }
    ],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "italy-budget": {
    "label": {
@@ -569,7 +569,7 @@
      ]
     }
    ],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "uk-budget": {
    "label": {
@@ -577,7 +577,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "us-tariffs": {
    "label": {
@@ -608,7 +608,7 @@
      ]
     }
    ],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "italy-inflation": {
    "label": {
@@ -673,7 +673,7 @@
      ]
     }
    ],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "venice-access-fee": {
    "label": {
@@ -681,7 +681,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "venice-mose": {
    "label": {
@@ -689,7 +689,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "lux-housing": {
    "label": {
@@ -854,9 +854,31 @@
        "url": "https://today.rtl.lu/news/luxembourg/luxembourg-banks-call-for-more-flexible-mortgage-loan-rules-1613143141"
       }
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "story_id": "sd8060b0b2d",
+     "headline": {
+      "en": "Luxembourg to open €250 million housing bond on 14 January",
+      "it": "Il Lussemburgo apre obbligazione abitativa da 250 milioni di euro il 14 gennaio"
+     },
+     "subheadline": {
+      "en": "Residents will pay no tax on interest, while Brussels questions a similar exemption on a defence bond.",
+      "it": "I residenti non pagheranno tasse sugli interessi, mentre Bruxelles mette in dubbio un’esenzione simile su un’obbligazione difensiva."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Luxembourg Times",
+       "url": "https://www.luxtimes.lu/businessandfinance/luxembourg-to-open-250m-housing-bond-for-savers-on-14-january/165496296.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "nyc-housing": {
    "label": {
@@ -864,7 +886,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "london-transport": {
    "label": {
@@ -1085,7 +1107,7 @@
      ]
     }
    ],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "milan-cortina": {
    "label": {
@@ -1093,7 +1115,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1101,7 +1123,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-03"
+   "checked": "2026-12-04"
   }
  }
 }
