@@ -1,10 +1,10 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "state": "published",
  "run": {
-  "started_at": "2026-12-04T04:44:41Z",
-  "finished_at": "2026-12-04T04:55:38Z",
-  "seconds": 656.5,
+  "started_at": "2026-12-05T12:31:19Z",
+  "finished_at": "2026-12-05T12:41:55Z",
+  "seconds": 636.3,
   "sources": {
    "checked": 209,
    "ok": 175,
@@ -82,45 +82,45 @@
    }
   },
   "items": {
-   "retrieved": 6571,
-   "fresh": 2683,
+   "retrieved": 6403,
+   "fresh": 2545,
    "dropped": {
-    "too_old": 3765,
-    "low_value": 38,
-    "date_missing": 12,
+    "low_value": 21,
+    "too_old": 3725,
+    "date_missing": 11,
     "opinion": 9,
-    "date_ambiguous": 54
+    "date_ambiguous": 82
    },
    "calendar": 10
   },
   "lookback_hours": 30,
-  "clusters": 1978,
-  "candidates_planned": 186,
-  "candidates_with_evidence": 186,
+  "clusters": 1773,
+  "candidates_planned": 194,
+  "candidates_with_evidence": 194,
   "stories": {
-   "articles": 15,
-   "briefs": 171,
+   "articles": 13,
+   "briefs": 181,
    "analyses": 0
   },
   "verification": {
-   "drafts": 28,
-   "published_articles": 15,
-   "fallback_briefs": 171,
-   "repairs": 20,
+   "drafts": 25,
+   "published_articles": 13,
+   "fallback_briefs": 181,
+   "repairs": 24,
    "language_regenerations": 3,
-   "unsupported_claims_detected": 134,
-   "unsupported_claims_blocked": 68,
-   "attribution_failures": 5,
-   "numerical_inconsistencies": 49,
-   "validation_failures": 36,
+   "unsupported_claims_detected": 135,
+   "unsupported_claims_blocked": 62,
+   "attribution_failures": 8,
+   "numerical_inconsistencies": 16,
+   "validation_failures": 38,
    "llm_errors": 0
   },
   "llm": {
    "calls": 140,
-   "failures": 15,
+   "failures": 16,
    "by_model": {
-    "groq:openai/gpt-oss-120b": 36,
-    "groq:openai/gpt-oss-20b": 15
+    "groq:openai/gpt-oss-120b": 35,
+    "groq:openai/gpt-oss-20b": 16
    },
    "circuit_open": false,
    "providers": [
@@ -151,9 +151,9 @@
   "market_errors": [],
   "errors": []
  },
- "updated_at": "2026-12-04T06:57:00Z",
- "last_published": "2026-12-04T06:57:00Z",
- "late": false,
+ "updated_at": "2026-12-05T12:41:55Z",
+ "last_published": "2026-12-05T12:41:55Z",
+ "late": true,
  "email": {
   "state": "disabled",
   "detail": "email.enabled is false in settings"

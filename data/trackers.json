@@ -81,7 +81,7 @@
      ]
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "fed-rates": {
    "label": {
@@ -89,7 +89,7 @@
     "it": "Federal Reserve"
    },
    "entries": [],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "boe-rates": {
    "label": {
@@ -158,7 +158,7 @@
      ]
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "italy-budget": {
    "label": {
@@ -567,9 +567,35 @@
        "url": "https://www.romatoday.it/politica/precari-ricerca-lettera-mattarella-legge-bilancio.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-05",
+     "story_id": "s0d62a6b691",
+     "headline": {
+      "en": "Unions call to scrap or amend hydroelectric article in budget",
+      "it": "Sindicati chiedono di stralciare o modificare l’articolo idroelettrico nella Manovra"
+     },
+     "subheadline": {
+      "en": "Labor groups and regions urge removal or overhaul of article 78 on hydro power.",
+      "it": "Le organizzazioni sindacali e le Regioni chiedono la rimozione o la revisione dell’articolo 78 sull’idroelettrico."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "ANSA Veneto",
+       "url": "https://www.ansa.it/veneto/notizie/2026/12/04/manovra-sindacati-articolo-78-su-idroelettrico-va-stralciato-o-modificato_012b5c5d-eddd-4119-8efe-a2b326668183.html"
+      },
+      {
+       "name": "Il Messaggero Economia",
+       "url": "https://www.ilmessaggero.it/economia/news/idroelettrico_sindacati_le_regioni_stralciare_la_norma_prelievo_di_energia-9932019.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "uk-budget": {
    "label": {
@@ -577,7 +603,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "us-tariffs": {
    "label": {
@@ -608,7 +634,7 @@
      ]
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "italy-inflation": {
    "label": {
@@ -673,7 +699,7 @@
      ]
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "venice-access-fee": {
    "label": {
@@ -681,7 +707,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "venice-mose": {
    "label": {
@@ -689,7 +715,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "lux-housing": {
    "label": {
@@ -876,9 +902,35 @@
        "url": "https://www.luxtimes.lu/businessandfinance/luxembourg-to-open-250m-housing-bond-for-savers-on-14-january/165496296.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-05",
+     "story_id": "s0457529881",
+     "headline": {
+      "en": "Housing collective leaves meeting with prime minister disappointed",
+      "it": "Il collettivo abitativo lascia la riunione del primo ministro deluso"
+     },
+     "subheadline": {
+      "en": "Campaigners say no new commitments were offered",
+      "it": "I manifestanti dicono che non sono stati offerti nuovi impegni"
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "RTL Today",
+       "url": "https://today.rtl.lu/news/luxembourg/housing-collective-disappointed-at-government-response-to-urgent-demands-49209818"
+      },
+      {
+       "name": "Luxembourg Times",
+       "url": "https://www.luxtimes.lu/luxembourg/not-enough-housing-campaigners-leave-meeting-with-frieden-without-new-commitments/165563461.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "nyc-housing": {
    "label": {
@@ -886,7 +938,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "london-transport": {
    "label": {
@@ -1107,7 +1159,7 @@
      ]
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "milan-cortina": {
    "label": {
@@ -1115,7 +1167,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1123,7 +1175,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   }
  }
 }
