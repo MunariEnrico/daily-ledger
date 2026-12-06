@@ -81,7 +81,7 @@
      ]
     }
    ],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "fed-rates": {
    "label": {
@@ -89,7 +89,7 @@
     "it": "Federal Reserve"
    },
    "entries": [],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "boe-rates": {
    "label": {
@@ -158,7 +158,7 @@
      ]
     }
    ],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "italy-budget": {
    "label": {
@@ -595,7 +595,7 @@
      ]
     }
    ],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "uk-budget": {
    "label": {
@@ -603,7 +603,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "us-tariffs": {
    "label": {
@@ -634,7 +634,7 @@
      ]
     }
    ],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "italy-inflation": {
    "label": {
@@ -699,7 +699,7 @@
      ]
     }
    ],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "venice-access-fee": {
    "label": {
@@ -707,7 +707,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "venice-mose": {
    "label": {
@@ -715,7 +715,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "lux-housing": {
    "label": {
@@ -928,9 +928,31 @@
        "url": "https://www.luxtimes.lu/luxembourg/not-enough-housing-campaigners-leave-meeting-with-frieden-without-new-commitments/165563461.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-06",
+     "story_id": "s26f966423d",
+     "headline": {
+      "en": "Buyers Take the Lead in Luxembourg New‑Build Housing",
+      "it": "Gli acquirenti prendono il comando nel mercato immobiliare di nuova costruzione in Lussemburgo"
+     },
+     "subheadline": {
+      "en": "Demand remains modest but opportunities persist for long‑term owners.",
+      "it": "La domanda resta contenuta ma le opportunità rimangono per chi pensa a lungo termine."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Luxemburger Wort",
+       "url": "https://www.wort.lu/mosaik/bauenwunnen/neubauprojekte-in-luxemburg-kaeufer-gewinnen-die-oberhand-zurueck/165094990.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "nyc-housing": {
    "label": {
@@ -938,7 +960,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "london-transport": {
    "label": {
@@ -1157,9 +1179,35 @@
        "url": "https://www.mylondon.news/news/transport/dlr-extension-thamesmead-going-ahead-34995857"
       }
      ]
+    },
+    {
+     "date": "2026-12-06",
+     "story_id": "s6aefa44c07",
+     "headline": {
+      "en": "London Underground strikes planned for December 2026",
+      "it": "Scioperi della metropolitana di Londra previsti per dicembre 2026"
+     },
+     "subheadline": {
+      "en": "Two walkouts fall on the city’s busiest shopping days",
+      "it": "Due scioperi coincidono con i giorni di maggior afflusso commerciale"
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "The Standard · London",
+       "url": "https://www.standard.co.uk/news/london/tube-strike-dates-december-rmt-london-underground-christmas-b1307007.html"
+      },
+      {
+       "name": "MyLondon",
+       "url": "https://www.mylondon.news/news/transport/london-underground-tfl-lines-set-35010055"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "milan-cortina": {
    "label": {
@@ -1167,7 +1215,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1175,7 +1223,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   }
  }
 }
