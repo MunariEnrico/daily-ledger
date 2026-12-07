@@ -1,10 +1,10 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "state": "published",
  "run": {
-  "started_at": "2026-12-06T12:29:00Z",
-  "finished_at": "2026-12-06T12:40:21Z",
-  "seconds": 681.1,
+  "started_at": "2026-12-07T14:05:32Z",
+  "finished_at": "2026-12-07T14:16:55Z",
+  "seconds": 683.9,
   "sources": {
    "checked": 209,
    "ok": 174,
@@ -39,8 +39,8 @@
     "guardian_us",
     "guardian_venice",
     "guardian_world",
-    "independent_business",
     "lequotidien",
+    "lexpress",
     "libero",
     "siliconlux",
     "ytali"
@@ -76,52 +76,52 @@
     "guardian_us": "HTTP 403",
     "guardian_venice": "HTTP 403",
     "guardian_world": "HTTP 403",
-    "independent_business": "feed parsed but contained no usable entries",
     "lequotidien": "HTTP 404",
+    "lexpress": "HTTP 500",
     "libero": "HTTP 404",
     "siliconlux": "HTTP 520",
     "ytali": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
    }
   },
   "items": {
-   "retrieved": 6264,
-   "fresh": 1713,
+   "retrieved": 6105,
+   "fresh": 2140,
    "dropped": {
-    "too_old": 4409,
-    "low_value": 27,
-    "opinion": 4,
-    "date_ambiguous": 91,
-    "date_missing": 10
+    "too_old": 3809,
+    "low_value": 26,
+    "date_missing": 13,
+    "opinion": 7,
+    "date_ambiguous": 100
    },
    "calendar": 10
   },
   "lookback_hours": 30,
-  "clusters": 1194,
-  "candidates_planned": 179,
-  "candidates_with_evidence": 178,
+  "clusters": 1480,
+  "candidates_planned": 177,
+  "candidates_with_evidence": 177,
   "stories": {
-   "articles": 17,
-   "briefs": 161,
+   "articles": 12,
+   "briefs": 165,
    "analyses": 0
   },
   "verification": {
-   "drafts": 26,
-   "published_articles": 17,
-   "fallback_briefs": 161,
-   "repairs": 23,
+   "drafts": 25,
+   "published_articles": 12,
+   "fallback_briefs": 165,
+   "repairs": 22,
    "language_regenerations": 4,
-   "unsupported_claims_detected": 96,
-   "unsupported_claims_blocked": 37,
-   "attribution_failures": 11,
-   "numerical_inconsistencies": 56,
-   "validation_failures": 34,
+   "unsupported_claims_detected": 110,
+   "unsupported_claims_blocked": 49,
+   "attribution_failures": 2,
+   "numerical_inconsistencies": 37,
+   "validation_failures": 38,
    "llm_errors": 0
   },
   "llm": {
    "calls": 140,
-   "failures": 14,
+   "failures": 13,
    "by_model": {
-    "groq:openai/gpt-oss-120b": 38,
+    "groq:openai/gpt-oss-120b": 37,
     "groq:openai/gpt-oss-20b": 13
    },
    "circuit_open": false,
@@ -153,8 +153,8 @@
   "market_errors": [],
   "errors": []
  },
- "updated_at": "2026-12-06T12:40:22Z",
- "last_published": "2026-12-06T12:40:22Z",
+ "updated_at": "2026-12-07T14:16:56Z",
+ "last_published": "2026-12-07T14:16:56Z",
  "late": true,
  "email": {
   "state": "disabled",

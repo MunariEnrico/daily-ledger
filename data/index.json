@@ -341,6 +341,15 @@
    "briefs": 161,
    "published_at": "2026-12-06T12:40:22Z",
    "late": true
+  },
+  "2026-12-07": {
+   "status": "published",
+   "started_at": "2026-12-07T14:05:32Z",
+   "built_at": "2026-12-07T14:16:55Z",
+   "articles": 12,
+   "briefs": 165,
+   "published_at": "2026-12-07T14:16:56Z",
+   "late": true
   }
  }
 }
