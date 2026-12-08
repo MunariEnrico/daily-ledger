@@ -350,6 +350,15 @@
    "briefs": 165,
    "published_at": "2026-12-07T14:16:56Z",
    "late": true
+  },
+  "2026-12-08": {
+   "status": "published",
+   "started_at": "2026-12-08T14:50:14Z",
+   "built_at": "2026-12-08T15:02:54Z",
+   "articles": 8,
+   "briefs": 185,
+   "published_at": "2026-12-08T15:02:54Z",
+   "late": true
   }
  }
 }
