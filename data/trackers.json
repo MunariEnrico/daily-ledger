@@ -81,15 +81,38 @@
      ]
     }
    ],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "fed-rates": {
    "label": {
     "en": "Federal Reserve",
     "it": "Federal Reserve"
    },
-   "entries": [],
-   "checked": "2026-12-08"
+   "entries": [
+    {
+     "date": "2026-12-09",
+     "story_id": "s526f19e782",
+     "headline": {
+      "en": "European markets climb as Fed decision looms",
+      "it": "I mercati europei salgono in attesa della Fed"
+     },
+     "subheadline": {
+      "en": "The Milan index gains are reported while Nvidia futures fall.",
+      "it": "L'indice di Milano registra guadagni mentre i future Nvidia scendono"
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "ANSA Economia",
+       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/borsa-leuropa-avanza-nonostante-i-tecnologici-in-attesa-della-fed_32ce8932-6072-4d32-be0c-109e3fb82813.html"
+      }
+     ]
+    }
+   ],
+   "checked": "2026-12-09"
   },
   "boe-rates": {
    "label": {
@@ -158,7 +181,7 @@
      ]
     }
    ],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "italy-budget": {
    "label": {
@@ -595,7 +618,7 @@
      ]
     }
    ],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "uk-budget": {
    "label": {
@@ -603,7 +626,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "us-tariffs": {
    "label": {
@@ -634,7 +657,7 @@
      ]
     }
    ],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "italy-inflation": {
    "label": {
@@ -699,7 +722,7 @@
      ]
     }
    ],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "venice-access-fee": {
    "label": {
@@ -707,7 +730,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "venice-mose": {
    "label": {
@@ -715,7 +738,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "lux-housing": {
    "label": {
@@ -952,7 +975,7 @@
      ]
     }
    ],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "nyc-housing": {
    "label": {
@@ -960,7 +983,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "london-transport": {
    "label": {
@@ -1207,7 +1230,7 @@
      ]
     }
    ],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "milan-cortina": {
    "label": {
@@ -1215,7 +1238,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1223,7 +1246,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-08"
+   "checked": "2026-12-09"
   }
  }
 }
