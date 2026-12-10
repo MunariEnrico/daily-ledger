@@ -1,0 +1,150 @@
+{
+ "started_at": "2026-12-10T18:49:09Z",
+ "finished_at": "2026-12-10T19:02:00Z",
+ "seconds": 771.5,
+ "sources": {
+  "checked": 209,
+  "ok": 175,
+  "failed": [
+   "euronews_business",
+   "guardian_business",
+   "guardian_china",
+   "guardian_culture",
+   "guardian_economics",
+   "guardian_europe",
+   "guardian_eurozone",
+   "guardian_france",
+   "guardian_germany",
+   "guardian_india",
+   "guardian_italy",
+   "guardian_japan",
+   "guardian_law",
+   "guardian_london",
+   "guardian_luxembourg",
+   "guardian_markets",
+   "guardian_middleeast",
+   "guardian_money",
+   "guardian_newyork",
+   "guardian_paris",
+   "guardian_politics",
+   "guardian_property",
+   "guardian_rates",
+   "guardian_society",
+   "guardian_tax",
+   "guardian_travel",
+   "guardian_uknews",
+   "guardian_us",
+   "guardian_venice",
+   "guardian_world",
+   "lequotidien",
+   "libero",
+   "siliconlux",
+   "ytali"
+  ],
+  "failures": {
+   "euronews_business": "HTTP 406",
+   "guardian_business": "HTTP 403",
+   "guardian_china": "HTTP 403",
+   "guardian_culture": "HTTP 403",
+   "guardian_economics": "HTTP 403",
+   "guardian_europe": "HTTP 403",
+   "guardian_eurozone": "HTTP 403",
+   "guardian_france": "HTTP 403",
+   "guardian_germany": "HTTP 403",
+   "guardian_india": "HTTP 403",
+   "guardian_italy": "HTTP 403",
+   "guardian_japan": "HTTP 403",
+   "guardian_law": "HTTP 403",
+   "guardian_london": "HTTP 403",
+   "guardian_luxembourg": "HTTP 403",
+   "guardian_markets": "HTTP 403",
+   "guardian_middleeast": "HTTP 403",
+   "guardian_money": "HTTP 403",
+   "guardian_newyork": "HTTP 403",
+   "guardian_paris": "HTTP 403",
+   "guardian_politics": "HTTP 403",
+   "guardian_property": "HTTP 403",
+   "guardian_rates": "HTTP 403",
+   "guardian_society": "HTTP 403",
+   "guardian_tax": "HTTP 403",
+   "guardian_travel": "HTTP 403",
+   "guardian_uknews": "HTTP 403",
+   "guardian_us": "HTTP 403",
+   "guardian_venice": "HTTP 403",
+   "guardian_world": "HTTP 403",
+   "lequotidien": "HTTP 404",
+   "libero": "HTTP 404",
+   "siliconlux": "HTTP 520",
+   "ytali": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  }
+ },
+ "items": {
+  "retrieved": 6432,
+  "fresh": 3089,
+  "dropped": {
+   "too_old": 3193,
+   "low_value": 14,
+   "date_missing": 15,
+   "opinion": 12,
+   "date_ambiguous": 99
+  },
+  "calendar": 10
+ },
+ "lookback_hours": 30,
+ "clusters": 2278,
+ "candidates_planned": 193,
+ "candidates_with_evidence": 193,
+ "stories": {
+  "articles": 10,
+  "briefs": 183,
+  "analyses": 0
+ },
+ "verification": {
+  "drafts": 26,
+  "published_articles": 10,
+  "fallback_briefs": 183,
+  "repairs": 25,
+  "language_regenerations": 5,
+  "unsupported_claims_detected": 94,
+  "unsupported_claims_blocked": 37,
+  "attribution_failures": 3,
+  "numerical_inconsistencies": 29,
+  "validation_failures": 44,
+  "llm_errors": 0
+ },
+ "llm": {
+  "calls": 140,
+  "failures": 12,
+  "by_model": {
+   "groq:openai/gpt-oss-120b": 42,
+   "groq:openai/gpt-oss-20b": 12
+  },
+  "circuit_open": false,
+  "providers": [
+   {
+    "name": "groq",
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-20b",
+     "qwen/qwen3.8-27b"
+    ],
+    "switched_off": false
+   },
+   {
+    "name": "gemini",
+    "models": [
+     "gemini-flash-lite-latest",
+     "gemini-flash-latest"
+    ],
+    "switched_off": false
+   }
+  ],
+  "exhausted_models": [],
+  "errors": [],
+  "budget": 140
+ },
+ "llm_status": "ok",
+ "market_status": "ok",
+ "market_errors": [],
+ "errors": []
+}
