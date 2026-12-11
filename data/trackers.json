@@ -81,7 +81,7 @@
      ]
     }
    ],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "fed-rates": {
    "label": {
@@ -112,7 +112,7 @@
      ]
     }
    ],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "boe-rates": {
    "label": {
@@ -181,7 +181,7 @@
      ]
     }
    ],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "italy-budget": {
    "label": {
@@ -618,7 +618,7 @@
      ]
     }
    ],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "uk-budget": {
    "label": {
@@ -626,7 +626,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "us-tariffs": {
    "label": {
@@ -657,7 +657,7 @@
      ]
     }
    ],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "italy-inflation": {
    "label": {
@@ -722,7 +722,7 @@
      ]
     }
    ],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "venice-access-fee": {
    "label": {
@@ -730,7 +730,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "venice-mose": {
    "label": {
@@ -738,7 +738,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "lux-housing": {
    "label": {
@@ -973,9 +973,31 @@
        "url": "https://www.wort.lu/mosaik/bauenwunnen/neubauprojekte-in-luxemburg-kaeufer-gewinnen-die-oberhand-zurueck/165094990.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-11",
+     "story_id": "s6e9d692778",
+     "headline": {
+      "en": "LCGB president Patrick Dury discusses wage and housing",
+      "it": "Il presidente LCGB Patrick Dury discute salario minimo e alloggio"
+     },
+     "subheadline": {
+      "en": "Trade union leader speaks on key social issues",
+      "it": "Il leader sindacale parla di questioni sociali chiave"
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "RTL Today",
+       "url": "https://today.rtl.lu/news/luxembourg/national-issues-to-remain-subject-of-trade-union-cooperation-668287075"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "nyc-housing": {
    "label": {
@@ -983,7 +1005,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "london-transport": {
    "label": {
@@ -1230,7 +1252,7 @@
      ]
     }
    ],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "milan-cortina": {
    "label": {
@@ -1238,7 +1260,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1246,7 +1268,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-10"
+   "checked": "2026-12-11"
   }
  }
 }

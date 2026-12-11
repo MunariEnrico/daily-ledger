@@ -1,0 +1,2092 @@
+[
+ {
+  "source_id": "agi",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 0.94,
+  "newest": "2026-12-11T19:54:54Z"
+ },
+ {
+  "source_id": "aljazeera",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.18,
+  "newest": "2026-12-11T19:15:51Z"
+ },
+ {
+  "source_id": "alteco",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.52,
+  "newest": "2026-12-11T05:00:00Z"
+ },
+ {
+  "source_id": "amny",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 0.42,
+  "newest": "2026-12-11T19:40:14Z"
+ },
+ {
+  "source_id": "ansa_cronaca",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 138,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 1.24,
+  "newest": "2026-12-11T19:55:38Z"
+ },
+ {
+  "source_id": "ansa_cultura",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 150,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 1.28,
+  "newest": "2026-12-11T19:27:16Z"
+ },
+ {
+  "source_id": "ansa_economia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 54,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 1.13,
+  "newest": "2026-12-11T19:48:11Z"
+ },
+ {
+  "source_id": "ansa_english",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 1.44,
+  "newest": "2026-12-11T19:37:34Z"
+ },
+ {
+  "source_id": "ansa_europa",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 12,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 1.14,
+  "newest": "2026-12-11T19:10:42Z"
+ },
+ {
+  "source_id": "ansa_lazio",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 37,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 1.05,
+  "newest": "2026-12-11T18:20:32Z"
+ },
+ {
+  "source_id": "ansa_lombardia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 72,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 1.13,
+  "newest": "2026-12-11T19:56:16Z"
+ },
+ {
+  "source_id": "ansa_mondo",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 54,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 1.12,
+  "newest": "2026-12-11T19:56:33Z"
+ },
+ {
+  "source_id": "ansa_politica",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 19,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 1.01,
+  "newest": "2026-12-11T19:53:22Z"
+ },
+ {
+  "source_id": "ansa_top",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 0.97,
+  "newest": "2026-12-11T19:47:56Z"
+ },
+ {
+  "source_id": "ansa_veneto",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 32,
+  "fetched_at": "2026-12-11T20:00:47Z",
+  "seconds": 1.05,
+  "newest": "2026-12-11T17:34:57Z"
+ },
+ {
+  "source_id": "atlantic",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:53Z",
+  "seconds": 1.27,
+  "newest": "2026-12-11T18:00:00Z"
+ },
+ {
+  "source_id": "axios",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:53Z",
+  "seconds": 1.32,
+  "newest": "2026-12-11T19:20:02Z"
+ },
+ {
+  "source_id": "bbc_asia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 17,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.64,
+  "newest": "2026-12-11T17:03:26Z"
+ },
+ {
+  "source_id": "bbc_business",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 54,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.11,
+  "newest": "2026-12-11T13:53:36Z"
+ },
+ {
+  "source_id": "bbc_europe",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.48,
+  "newest": "2026-12-11T18:47:24Z"
+ },
+ {
+  "source_id": "bbc_london",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 29,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.39,
+  "newest": "2026-12-11T18:59:42Z"
+ },
+ {
+  "source_id": "bbc_middleeast",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 27,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.43,
+  "newest": "2026-12-11T13:18:53Z"
+ },
+ {
+  "source_id": "bbc_politics",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 60,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.6,
+  "newest": "2026-12-11T19:32:10Z"
+ },
+ {
+  "source_id": "bbc_tech",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 21,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.38,
+  "newest": "2026-12-11T17:19:25Z"
+ },
+ {
+  "source_id": "bbc_uk",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 34,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.9,
+  "newest": "2026-12-11T19:47:01Z"
+ },
+ {
+  "source_id": "bbc_us",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 24,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 0.35,
+  "newest": "2026-12-11T17:18:35Z"
+ },
+ {
+  "source_id": "bbc_world",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.55,
+  "newest": "2026-12-11T18:56:18Z"
+ },
+ {
+  "source_id": "bea",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 1.03,
+  "newest": "2026-12-10T13:30:00Z"
+ },
+ {
+  "source_id": "bis",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 5,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.58,
+  "newest": "2026-12-08T00:00:00Z"
+ },
+ {
+  "source_id": "boe_news",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.76,
+  "newest": "2026-12-11T10:00:00Z"
+ },
+ {
+  "source_id": "boe_pubs",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.93,
+  "newest": "2026-12-11T14:02:00Z"
+ },
+ {
+  "source_id": "boj",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 46,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.42,
+  "newest": "2026-12-11T05:00:00Z"
+ },
+ {
+  "source_id": "bundesbank",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 2.49,
+  "newest": "2026-12-09T12:00:00Z"
+ },
+ {
+  "source_id": "cityam",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 30,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.24,
+  "newest": "2026-12-11T16:36:11Z"
+ },
+ {
+  "source_id": "comune_venezia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 1.79,
+  "newest": "2026-12-09T11:22:38Z"
+ },
+ {
+  "source_id": "comune_venezia_live",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.89,
+  "newest": "2026-12-11T15:43:44Z"
+ },
+ {
+  "source_id": "consilium",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.3,
+  "newest": "2026-12-11T16:55:00Z"
+ },
+ {
+  "source_id": "contacto",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 1.21,
+  "newest": "2026-12-11T19:00:00Z"
+ },
+ {
+  "source_id": "corriere_economia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.72,
+  "newest": "2026-12-11T19:39:38Z"
+ },
+ {
+  "source_id": "corriere_milano",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.91,
+  "newest": "2026-12-11T18:43:13Z"
+ },
+ {
+  "source_id": "corriere_roma",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.83,
+  "newest": "2026-12-11T19:20:54Z"
+ },
+ {
+  "source_id": "cssf",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 1.06,
+  "newest": null
+ },
+ {
+  "source_id": "dailymail",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 150,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.95,
+  "newest": "2026-12-11T19:55:39Z"
+ },
+ {
+  "source_id": "domani",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 0.46,
+  "newest": "2026-12-11T19:48:20Z"
+ },
+ {
+  "source_id": "dw",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 146,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.53,
+  "newest": "2026-12-11T18:36:00Z"
+ },
+ {
+  "source_id": "eba",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.79,
+  "newest": "2026-12-09T16:00:02Z"
+ },
+ {
+  "source_id": "ec_press",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.45,
+  "newest": "2026-12-11T15:44:56Z"
+ },
+ {
+  "source_id": "ecb_press",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 15,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.66,
+  "newest": "2026-12-10T07:00:00Z"
+ },
+ {
+  "source_id": "ecb_pub",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 15,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 1.03,
+  "newest": "2026-12-11T09:00:00Z"
+ },
+ {
+  "source_id": "economictimes",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 76,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.29,
+  "newest": "2026-12-11T06:36:36Z"
+ },
+ {
+  "source_id": "economist_britain",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 150,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.92,
+  "newest": "2026-12-10T14:07:35Z"
+ },
+ {
+  "source_id": "economist_business",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 150,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.92,
+  "newest": "2026-12-10T14:07:35Z"
+ },
+ {
+  "source_id": "economist_europe",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 150,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 1.46,
+  "newest": "2026-12-11T19:28:24Z"
+ },
+ {
+  "source_id": "economist_finance",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 150,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.26,
+  "newest": "2026-12-10T10:10:45Z"
+ },
+ {
+  "source_id": "economist_intl",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 150,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.93,
+  "newest": "2026-12-10T14:07:35Z"
+ },
+ {
+  "source_id": "economist_us",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 150,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.76,
+  "newest": "2026-12-10T14:07:35Z"
+ },
+ {
+  "source_id": "euractiv",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.77,
+  "newest": "2026-12-11T17:41:16Z"
+ },
+ {
+  "source_id": "euronews",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.25,
+  "newest": "2026-12-11T17:20:30Z"
+ },
+ {
+  "source_id": "euronews_business",
+  "ok": false,
+  "status": 406,
+  "error": "HTTP 406",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.53,
+  "newest": null
+ },
+ {
+  "source_id": "europarl",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.17,
+  "newest": "2026-12-10T14:03:01Z"
+ },
+ {
+  "source_id": "fatto",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 0.72,
+  "newest": "2026-12-11T19:03:12Z"
+ },
+ {
+  "source_id": "fca",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.36,
+  "newest": "2026-12-11T16:10:00Z"
+ },
+ {
+  "source_id": "fed_all",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 0.22,
+  "newest": "2026-12-11T16:00:00Z"
+ },
+ {
+  "source_id": "fed_monetary",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 15,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 0.63,
+  "newest": "2026-12-09T19:00:00Z"
+ },
+ {
+  "source_id": "forbes_it",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 1.44,
+  "newest": "2026-12-11T17:34:08Z"
+ },
+ {
+  "source_id": "france24_en",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 24,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.31,
+  "newest": "2026-12-11T18:48:29Z"
+ },
+ {
+  "source_id": "france24_europe",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 30,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.74,
+  "newest": "2026-12-11T17:22:50Z"
+ },
+ {
+  "source_id": "france24_france",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 30,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.64,
+  "newest": "2026-12-11T16:08:54Z"
+ },
+ {
+  "source_id": "fsb",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.82,
+  "newest": "2026-12-10T15:07:31Z"
+ },
+ {
+  "source_id": "ft_companies",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.88,
+  "newest": "2026-12-11T19:55:42Z"
+ },
+ {
+  "source_id": "ft_economy",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.79,
+  "newest": "2026-12-11T18:00:06Z"
+ },
+ {
+  "source_id": "ft_europe",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 1.04,
+  "newest": "2026-12-11T17:19:01Z"
+ },
+ {
+  "source_id": "ft_home",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 12,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.61,
+  "newest": "2026-12-11T19:09:28Z"
+ },
+ {
+  "source_id": "ft_markets",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.9,
+  "newest": "2026-12-11T19:09:28Z"
+ },
+ {
+  "source_id": "ft_uk",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.59,
+  "newest": "2026-12-11T18:00:06Z"
+ },
+ {
+  "source_id": "ft_us",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:56Z",
+  "seconds": 0.71,
+  "newest": "2026-12-11T19:09:28Z"
+ },
+ {
+  "source_id": "gazzettino_economia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:51Z",
+  "seconds": 1.63,
+  "newest": "2026-12-11T07:00:10Z"
+ },
+ {
+  "source_id": "gazzettino_venezia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:51Z",
+  "seconds": 1.45,
+  "newest": "2026-12-11T20:00:44Z"
+ },
+ {
+  "source_id": "genteveneta",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:51Z",
+  "seconds": 0.83,
+  "newest": "2026-12-11T18:17:13Z"
+ },
+ {
+  "source_id": "gothamist",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 40,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 0.41,
+  "newest": "2026-12-11T20:00:08Z"
+ },
+ {
+  "source_id": "governo_it",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 0.97,
+  "newest": "2026-12-11T18:13:53Z"
+ },
+ {
+  "source_id": "guardian_business",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 0.48,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_china",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.5,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_culture",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.36,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_economics",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 0.37,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_europe",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.34,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_eurozone",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.66,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_france",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.13,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_germany",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.3,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_india",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.39,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_italy",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 0.13,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_japan",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.27,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_law",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.39,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_london",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.33,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_luxembourg",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.43,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_markets",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.67,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_middleeast",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.13,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_money",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.45,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_newyork",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 0.25,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_paris",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.6,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_politics",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.56,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_property",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.43,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_rates",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.7,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_society",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.4,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_tax",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.55,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_travel",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.36,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_uknews",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:55Z",
+  "seconds": 0.57,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_us",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 0.77,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_venice",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.22,
+  "newest": null
+ },
+ {
+  "source_id": "guardian_world",
+  "ok": false,
+  "status": 403,
+  "error": "HTTP 403",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 0.35,
+  "newest": null
+ },
+ {
+  "source_id": "hindu_business",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 60,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.31,
+  "newest": "2026-12-11T17:38:08Z"
+ },
+ {
+  "source_id": "hmrc",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.62,
+  "newest": "2026-12-11T16:40:38Z"
+ },
+ {
+  "source_id": "hmt",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.31,
+  "newest": "2026-12-11T17:15:00Z"
+ },
+ {
+  "source_id": "huffpost",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:00:53Z",
+  "seconds": 0.8,
+  "newest": "2026-12-10T20:20:15Z"
+ },
+ {
+  "source_id": "humanite",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.95,
+  "newest": "2026-12-11T19:00:49Z"
+ },
+ {
+  "source_id": "independent_business",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 12,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.87,
+  "newest": "2026-12-11T18:37:56Z"
+ },
+ {
+  "source_id": "independent_uk",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 59,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.81,
+  "newest": "2026-12-11T19:44:44Z"
+ },
+ {
+  "source_id": "internazionale",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 96,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 0.49,
+  "newest": "2026-12-11T17:27:52Z"
+ },
+ {
+  "source_id": "istat",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 3.13,
+  "newest": "2026-12-11T13:45:24Z"
+ },
+ {
+  "source_id": "japantimes",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 30,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.71,
+  "newest": "2026-12-11T16:05:00Z"
+ },
+ {
+  "source_id": "jeuneafrique",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 30,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.29,
+  "newest": "2026-12-11T19:00:46Z"
+ },
+ {
+  "source_id": "land",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.76,
+  "newest": "2026-12-11T15:50:26Z"
+ },
+ {
+  "source_id": "latimes_business",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 91,
+  "fetched_at": "2026-12-11T20:00:53Z",
+  "seconds": 0.47,
+  "newest": "2026-12-11T11:00:00Z"
+ },
+ {
+  "source_id": "latribune",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.38,
+  "newest": "2026-12-11T18:25:36Z"
+ },
+ {
+  "source_id": "lavoce",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 3.78,
+  "newest": "2026-12-11T09:50:00Z"
+ },
+ {
+  "source_id": "lemonde",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 16,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.3,
+  "newest": "2026-12-11T19:17:13Z"
+ },
+ {
+  "source_id": "lemonde_economie",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.73,
+  "newest": "2026-12-11T19:24:25Z"
+ },
+ {
+  "source_id": "lemonde_en",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 14,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.48,
+  "newest": "2026-12-11T16:37:17Z"
+ },
+ {
+  "source_id": "lemonde_en_economy",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.51,
+  "newest": "2026-12-11T17:21:26Z"
+ },
+ {
+  "source_id": "lemonde_en_france",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.35,
+  "newest": "2026-12-11T19:00:04Z"
+ },
+ {
+  "source_id": "lemonde_paris",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.68,
+  "newest": "2026-12-11T04:00:07Z"
+ },
+ {
+  "source_id": "lemonde_politique",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.62,
+  "newest": "2026-12-11T19:17:13Z"
+ },
+ {
+  "source_id": "leparisien_paris",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.69,
+  "newest": null
+ },
+ {
+  "source_id": "lequotidien",
+  "ok": false,
+  "status": 404,
+  "error": "HTTP 404",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.46,
+  "newest": null
+ },
+ {
+  "source_id": "lexpress",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 1.04,
+  "newest": "2026-12-11T17:21:13Z"
+ },
+ {
+  "source_id": "liberation",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.56,
+  "newest": "2026-12-11T19:56:27Z"
+ },
+ {
+  "source_id": "libero",
+  "ok": false,
+  "status": 404,
+  "error": "HTTP 404",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 0.55,
+  "newest": null
+ },
+ {
+  "source_id": "luxtimes",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.63,
+  "newest": "2026-12-11T16:36:19Z"
+ },
+ {
+  "source_id": "manifesto",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 1.72,
+  "newest": "2026-12-10T23:04:09Z"
+ },
+ {
+  "source_id": "marketwatch",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:53Z",
+  "seconds": 0.45,
+  "newest": "2026-12-11T18:56:00Z"
+ },
+ {
+  "source_id": "mediapart",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.39,
+  "newest": "2026-12-11T19:13:12Z"
+ },
+ {
+  "source_id": "mef",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 1.07,
+  "newest": "2026-12-11T14:10:51Z"
+ },
+ {
+  "source_id": "messaggero",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.72,
+  "newest": "2026-12-11T19:30:50Z"
+ },
+ {
+  "source_id": "messaggero_economia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 0.96,
+  "newest": "2026-12-11T15:31:13Z"
+ },
+ {
+  "source_id": "messaggero_roma",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 1.02,
+  "newest": "2026-12-11T16:54:02Z"
+ },
+ {
+  "source_id": "milanotoday",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:51Z",
+  "seconds": 1.24,
+  "newest": "2026-12-11T19:01:34Z"
+ },
+ {
+  "source_id": "moneyit",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 101,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 2.94,
+  "newest": "2026-12-11T17:20:00Z"
+ },
+ {
+  "source_id": "moneyweek",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 1.13,
+  "newest": "2026-12-11T14:30:00Z"
+ },
+ {
+  "source_id": "mylondon",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.43,
+  "newest": "2026-12-11T18:40:00Z"
+ },
+ {
+  "source_id": "nationalreview",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:53Z",
+  "seconds": 0.27,
+  "newest": "2026-12-11T19:20:14Z"
+ },
+ {
+  "source_id": "newrepublic",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:53Z",
+  "seconds": 2.42,
+  "newest": "2026-12-11T18:52:41Z"
+ },
+ {
+  "source_id": "newstatesman",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.6,
+  "newest": "2026-12-11T19:54:45Z"
+ },
+ {
+  "source_id": "nouvelobs",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 150,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.59,
+  "newest": "2026-12-11T19:50:38Z"
+ },
+ {
+  "source_id": "nypost_metro",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 1.06,
+  "newest": "2026-12-11T19:44:24Z"
+ },
+ {
+  "source_id": "nyt_artdesign",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 21,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.68,
+  "newest": "2026-12-11T19:07:33Z"
+ },
+ {
+  "source_id": "nyt_business",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 49,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.71,
+  "newest": "2026-12-11T19:53:47Z"
+ },
+ {
+  "source_id": "nyt_economy",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.57,
+  "newest": "2026-12-11T19:53:47Z"
+ },
+ {
+  "source_id": "nyt_europe",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.41,
+  "newest": "2026-12-11T19:37:14Z"
+ },
+ {
+  "source_id": "nyt_nyregion",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.15,
+  "newest": "2026-12-11T19:45:46Z"
+ },
+ {
+  "source_id": "nyt_politics",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 22,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.53,
+  "newest": "2026-12-11T19:32:35Z"
+ },
+ {
+  "source_id": "nyt_realestate",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.16,
+  "newest": "2026-12-11T10:01:19Z"
+ },
+ {
+  "source_id": "nyt_travel",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.49,
+  "newest": "2026-12-11T19:37:26Z"
+ },
+ {
+  "source_id": "nyt_world",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 56,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.29,
+  "newest": "2026-12-11T19:37:26Z"
+ },
+ {
+  "source_id": "nyt_yourmoney",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.23,
+  "newest": "2026-12-11T14:00:05Z"
+ },
+ {
+  "source_id": "ons_calendar",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.7,
+  "newest": "2026-12-11T07:00:00Z"
+ },
+ {
+  "source_id": "open",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 12,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 0.38,
+  "newest": "2026-12-11T19:38:37Z"
+ },
+ {
+  "source_id": "politico_eu",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.2,
+  "newest": "2026-12-11T18:00:05Z"
+ },
+ {
+  "source_id": "politico_us",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 30,
+  "fetched_at": "2026-12-11T20:00:53Z",
+  "seconds": 0.15,
+  "newest": "2026-12-11T13:19:47Z"
+ },
+ {
+  "source_id": "rainews",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 41,
+  "fetched_at": "2026-12-11T20:00:48Z",
+  "seconds": 0.52,
+  "newest": "2026-12-11T19:41:02Z"
+ },
+ {
+  "source_id": "rbi",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.18,
+  "newest": "2026-12-11T08:50:00Z"
+ },
+ {
+  "source_id": "repubblica",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 30,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.47,
+  "newest": "2026-12-11T18:40:13Z"
+ },
+ {
+  "source_id": "repubblica_economia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.76,
+  "newest": "2026-12-11T19:03:14Z"
+ },
+ {
+  "source_id": "repubblica_politica",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.67,
+  "newest": "2026-12-11T19:44:18Z"
+ },
+ {
+  "source_id": "rfi_en",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 22,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.2,
+  "newest": "2026-12-11T17:01:36Z"
+ },
+ {
+  "source_id": "rollcall",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:53Z",
+  "seconds": 2.48,
+  "newest": "2026-12-11T13:36:26Z"
+ },
+ {
+  "source_id": "romatoday",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:51Z",
+  "seconds": 1.03,
+  "newest": "2026-12-11T19:11:00Z"
+ },
+ {
+  "source_id": "rtl_lu",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 21,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.39,
+  "newest": "2026-12-11T19:51:43Z"
+ },
+ {
+  "source_id": "rtl_today",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.62,
+  "newest": "2026-12-11T19:05:44Z"
+ },
+ {
+  "source_id": "scmp_business",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 1.14,
+  "newest": "2026-12-11T13:00:10Z"
+ },
+ {
+  "source_id": "scmp_news",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.68,
+  "newest": "2026-12-11T19:39:46Z"
+ },
+ {
+  "source_id": "sec",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 0.33,
+  "newest": "2026-12-11T17:39:07Z"
+ },
+ {
+  "source_id": "siliconlux",
+  "ok": false,
+  "status": 520,
+  "error": "HTTP 520",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.56,
+  "newest": null
+ },
+ {
+  "source_id": "skytg24",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 100,
+  "fetched_at": "2026-12-11T20:00:48Z",
+  "seconds": 0.71,
+  "newest": "2026-12-11T11:00:00Z"
+ },
+ {
+  "source_id": "sole24_casa",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 8,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 1.11,
+  "newest": "2026-12-11T12:18:12Z"
+ },
+ {
+  "source_id": "sole24_cultura",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 8,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.84,
+  "newest": "2026-12-11T18:17:00Z"
+ },
+ {
+  "source_id": "sole24_economia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 12,
+  "fetched_at": "2026-12-11T20:00:48Z",
+  "seconds": 0.87,
+  "newest": "2026-12-11T19:04:50Z"
+ },
+ {
+  "source_id": "sole24_finanza",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 9,
+  "fetched_at": "2026-12-11T20:00:48Z",
+  "seconds": 0.81,
+  "newest": "2026-12-11T16:35:40Z"
+ },
+ {
+  "source_id": "sole24_italia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 12,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.68,
+  "newest": "2026-12-11T18:25:00Z"
+ },
+ {
+  "source_id": "sole24_moda",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 9,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.53,
+  "newest": "2026-12-11T10:52:00Z"
+ },
+ {
+  "source_id": "sole24_mondo",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 1.15,
+  "newest": "2026-12-11T19:16:00Z"
+ },
+ {
+  "source_id": "sole24_norme",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 7,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.89,
+  "newest": "2026-12-11T17:24:00Z"
+ },
+ {
+  "source_id": "sole24_viaggi",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 9,
+  "fetched_at": "2026-12-11T20:00:49Z",
+  "seconds": 0.55,
+  "newest": "2026-12-11T12:03:25Z"
+ },
+ {
+  "source_id": "standard_london",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 17,
+  "fetched_at": "2026-12-11T20:00:57Z",
+  "seconds": 0.53,
+  "newest": "2026-12-11T18:35:45Z"
+ },
+ {
+  "source_id": "statec",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 2.23,
+  "newest": "2026-12-09T10:15:00Z"
+ },
+ {
+  "source_id": "tgcom24",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 30,
+  "fetched_at": "2026-12-11T20:00:48Z",
+  "seconds": 0.48,
+  "newest": "2026-12-11T19:29:58Z"
+ },
+ {
+  "source_id": "thecity",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:54Z",
+  "seconds": 1.88,
+  "newest": "2026-12-11T10:00:00Z"
+ },
+ {
+  "source_id": "thehill",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 15,
+  "fetched_at": "2026-12-11T20:00:53Z",
+  "seconds": 1.46,
+  "newest": "2026-12-11T19:58:58Z"
+ },
+ {
+  "source_id": "thelocal_de",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.58,
+  "newest": "2026-12-11T15:04:13Z"
+ },
+ {
+  "source_id": "thelocal_fr",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.7,
+  "newest": "2026-12-11T15:20:57Z"
+ },
+ {
+  "source_id": "thelocal_it",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:50Z",
+  "seconds": 1.17,
+  "newest": "2026-12-11T14:33:42Z"
+ },
+ {
+  "source_id": "venetoeconomia",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 5,
+  "fetched_at": "2026-12-11T20:00:51Z",
+  "seconds": 2.49,
+  "newest": "2026-12-11T14:02:21Z"
+ },
+ {
+  "source_id": "veneziatoday",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 25,
+  "fetched_at": "2026-12-11T20:00:51Z",
+  "seconds": 1.08,
+  "newest": "2026-12-11T17:02:06Z"
+ },
+ {
+  "source_id": "vox",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:00:53Z",
+  "seconds": 0.75,
+  "newest": "2026-12-11T15:25:00Z"
+ },
+ {
+  "source_id": "wort",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 50,
+  "fetched_at": "2026-12-11T20:00:58Z",
+  "seconds": 0.68,
+  "newest": "2026-12-11T18:04:14Z"
+ },
+ {
+  "source_id": "woxx",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 20,
+  "fetched_at": "2026-12-11T20:00:59Z",
+  "seconds": 0.54,
+  "newest": "2026-12-11T16:04:30Z"
+ },
+ {
+  "source_id": "wsj_markets",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 61,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.2,
+  "newest": "2026-12-11T19:35:00Z"
+ },
+ {
+  "source_id": "wsj_world",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 71,
+  "fetched_at": "2026-12-11T20:00:52Z",
+  "seconds": 0.82,
+  "newest": "2026-12-11T19:26:00Z"
+ },
+ {
+  "source_id": "wto",
+  "ok": true,
+  "status": 200,
+  "error": "",
+  "n_items": 10,
+  "fetched_at": "2026-12-11T20:01:00Z",
+  "seconds": 0.51,
+  "newest": "2026-12-11T00:00:00Z"
+ },
+ {
+  "source_id": "ytali",
+  "ok": false,
+  "status": "ERR",
+  "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "n_items": 0,
+  "fetched_at": "2026-12-11T20:00:51Z",
+  "seconds": 6.58,
+  "newest": null
+ }
+]
