@@ -81,7 +81,7 @@
      ]
     }
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "fed-rates": {
    "label": {
@@ -112,7 +112,7 @@
      ]
     }
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "boe-rates": {
    "label": {
@@ -181,7 +181,7 @@
      ]
     }
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "italy-budget": {
    "label": {
@@ -618,7 +618,7 @@
      ]
     }
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "uk-budget": {
    "label": {
@@ -626,7 +626,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "us-tariffs": {
    "label": {
@@ -657,7 +657,7 @@
      ]
     }
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "italy-inflation": {
    "label": {
@@ -722,7 +722,7 @@
      ]
     }
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "venice-access-fee": {
    "label": {
@@ -730,7 +730,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "venice-mose": {
    "label": {
@@ -738,7 +738,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "lux-housing": {
    "label": {
@@ -997,7 +997,7 @@
      ]
     }
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "nyc-housing": {
    "label": {
@@ -1005,7 +1005,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "london-transport": {
    "label": {
@@ -1252,7 +1252,7 @@
      ]
     }
    ],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "milan-cortina": {
    "label": {
@@ -1260,7 +1260,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1268,7 +1268,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-12"
   }
  }
 }
