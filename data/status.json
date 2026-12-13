@@ -1,14 +1,15 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "state": "published",
  "run": {
-  "started_at": "2026-12-12T18:50:25Z",
-  "finished_at": "2026-12-12T19:02:08Z",
-  "seconds": 703.1,
+  "started_at": "2026-12-13T18:19:17Z",
+  "finished_at": "2026-12-13T18:32:01Z",
+  "seconds": 764.3,
   "sources": {
    "checked": 209,
    "ok": 174,
    "failed": [
+    "euronews",
     "euronews_business",
     "guardian_business",
     "guardian_china",
@@ -39,13 +40,13 @@
     "guardian_us",
     "guardian_venice",
     "guardian_world",
-    "independent_business",
     "lequotidien",
     "libero",
     "siliconlux",
     "ytali"
    ],
    "failures": {
+    "euronews": "HTTP 406",
     "euronews_business": "HTTP 406",
     "guardian_business": "HTTP 403",
     "guardian_china": "HTTP 403",
@@ -76,7 +77,6 @@
     "guardian_us": "HTTP 403",
     "guardian_venice": "HTTP 403",
     "guardian_world": "HTTP 403",
-    "independent_business": "feed parsed but contained no usable entries",
     "lequotidien": "HTTP 404",
     "libero": "HTTP 404",
     "siliconlux": "HTTP 520",
@@ -84,45 +84,45 @@
    }
   },
   "items": {
-   "retrieved": 6220,
-   "fresh": 2222,
+   "retrieved": 6028,
+   "fresh": 1712,
    "dropped": {
-    "low_value": 23,
-    "too_old": 3863,
+    "low_value": 24,
+    "too_old": 4192,
     "date_missing": 12,
     "opinion": 7,
-    "date_ambiguous": 83
+    "date_ambiguous": 71
    },
    "calendar": 10
   },
   "lookback_hours": 30,
-  "clusters": 1583,
-  "candidates_planned": 187,
-  "candidates_with_evidence": 187,
+  "clusters": 1097,
+  "candidates_planned": 166,
+  "candidates_with_evidence": 166,
   "stories": {
-   "articles": 11,
-   "briefs": 176,
+   "articles": 16,
+   "briefs": 150,
    "analyses": 0
   },
   "verification": {
-   "drafts": 25,
-   "published_articles": 11,
-   "fallback_briefs": 176,
-   "repairs": 23,
-   "language_regenerations": 4,
-   "unsupported_claims_detected": 124,
-   "unsupported_claims_blocked": 67,
+   "drafts": 27,
+   "published_articles": 16,
+   "fallback_briefs": 150,
+   "repairs": 24,
+   "language_regenerations": 2,
+   "unsupported_claims_detected": 145,
+   "unsupported_claims_blocked": 70,
    "attribution_failures": 5,
-   "numerical_inconsistencies": 24,
-   "validation_failures": 40,
+   "numerical_inconsistencies": 29,
+   "validation_failures": 36,
    "llm_errors": 0
   },
   "llm": {
    "calls": 140,
-   "failures": 14,
+   "failures": 12,
    "by_model": {
-    "groq:openai/gpt-oss-120b": 38,
-    "groq:openai/gpt-oss-20b": 13
+    "groq:openai/gpt-oss-120b": 41,
+    "groq:openai/gpt-oss-20b": 11
    },
    "circuit_open": false,
    "providers": [
@@ -153,8 +153,8 @@
   "market_errors": [],
   "errors": []
  },
- "updated_at": "2026-12-12T19:02:08Z",
- "last_published": "2026-12-12T19:02:08Z",
+ "updated_at": "2026-12-13T18:32:02Z",
+ "last_published": "2026-12-13T18:32:02Z",
  "late": true,
  "email": {
   "state": "disabled",

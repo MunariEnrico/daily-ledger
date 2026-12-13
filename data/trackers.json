@@ -81,7 +81,7 @@
      ]
     }
    ],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "fed-rates": {
    "label": {
@@ -112,7 +112,7 @@
      ]
     }
    ],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "boe-rates": {
    "label": {
@@ -181,7 +181,7 @@
      ]
     }
    ],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "italy-budget": {
    "label": {
@@ -618,7 +618,7 @@
      ]
     }
    ],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "uk-budget": {
    "label": {
@@ -626,7 +626,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "us-tariffs": {
    "label": {
@@ -655,9 +655,39 @@
        "url": "https://www.luxtimes.lu/luxembourg/conflict-in-the-middle-east-and-low-eu-storage-levels-fuel-gas-price-fears/164467326.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-13",
+     "story_id": "scb844f0b6e",
+     "headline": {
+      "en": "Canada and India announce major tariff‑cutting trade deal",
+      "it": "Canada e India annunciano un accordo commerciale per ridurre la maggior parte delle tariffe"
+     },
+     "subheadline": {
+      "en": "Leaders say negotiations concluded, targeting over 95% of bilateral trade",
+      "it": "I leader dichiarano conclusi i negoziati, puntando a oltre il 95 % del commercio bilaterale"
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Le Monde in English",
+       "url": "https://www.lemonde.fr/en/international/article/2026/12/13/canada-and-india-agree-to-slash-or-eliminate-most-tariffs_6802270_4.html"
+      },
+      {
+       "name": "The New York Times · World",
+       "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+      },
+      {
+       "name": "BBC News · US & Canada",
+       "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "italy-inflation": {
    "label": {
@@ -722,7 +752,7 @@
      ]
     }
    ],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "venice-access-fee": {
    "label": {
@@ -730,7 +760,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "venice-mose": {
    "label": {
@@ -738,7 +768,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "lux-housing": {
    "label": {
@@ -997,7 +1027,7 @@
      ]
     }
    ],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "nyc-housing": {
    "label": {
@@ -1005,7 +1035,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "london-transport": {
    "label": {
@@ -1250,9 +1280,31 @@
        "url": "https://www.mylondon.news/news/transport/london-underground-tfl-lines-set-35010055"
       }
      ]
+    },
+    {
+     "date": "2026-12-13",
+     "story_id": "sbb09c89971",
+     "headline": {
+      "en": "TfL and RMT hold emergency talks to avoid Tube strikes",
+      "it": "TfL e RMT avviano colloqui urgenti per evitare scioperi della metropolitana"
+     },
+     "subheadline": {
+      "en": "Negotiations aim to stop 24‑hour driver walkouts scheduled for Thursday and Saturday.",
+      "it": "Le trattative mirano a bloccare gli scioperi di 24 ore dei conducenti previsti per giovedì e sabato."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "The Standard · London",
+       "url": "https://www.standard.co.uk/news/london/tube-strikes-talks-rmt-london-underground-drivers-tfl-b1308838.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "milan-cortina": {
    "label": {
@@ -1260,7 +1312,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1268,7 +1320,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
   }
  }
 }
