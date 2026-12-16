@@ -79,9 +79,35 @@
        "url": "https://www.ilmessaggero.it/economia/news/lagarde_inflazione_alta_rialzo_tassi_bce-9875806.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "story_id": "s9b1f2dd0ec",
+     "headline": {
+      "en": "European markets dip as euro weakens",
+      "it": "Mercati europei in calo, euro indebolito"
+     },
+     "subheadline": {
+      "en": "Milan shares down 0.5% while euro slides against the dollar",
+      "it": "Le azioni di Milano scendono dello 0,5% mentre l’euro cala contro il dollaro"
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "ANSA Economia",
+       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-in-calo-attende-la-bce-milano-05_27ac0eb4-af71-42bf-9f14-9d9ed9aa61c7.html"
+      },
+      {
+       "name": "ANSA Economia",
+       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-piatta-con-leuropa-debole-bene-stm-4_0e14f303-c5a5-4de2-8ef2-2167fa8f0750.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "fed-rates": {
    "label": {
@@ -112,7 +138,7 @@
      ]
     }
    ],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "boe-rates": {
    "label": {
@@ -181,7 +207,7 @@
      ]
     }
    ],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "italy-budget": {
    "label": {
@@ -618,7 +644,7 @@
      ]
     }
    ],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "uk-budget": {
    "label": {
@@ -626,7 +652,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "us-tariffs": {
    "label": {
@@ -687,7 +713,7 @@
      ]
     }
    ],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "italy-inflation": {
    "label": {
@@ -752,7 +778,7 @@
      ]
     }
    ],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "venice-access-fee": {
    "label": {
@@ -760,7 +786,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "venice-mose": {
    "label": {
@@ -768,7 +794,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "lux-housing": {
    "label": {
@@ -1027,7 +1053,7 @@
      ]
     }
    ],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "nyc-housing": {
    "label": {
@@ -1035,7 +1061,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "london-transport": {
    "label": {
@@ -1302,9 +1328,43 @@
        "url": "https://www.standard.co.uk/news/london/tube-strikes-talks-rmt-london-underground-drivers-tfl-b1308838.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "story_id": "se7cb9b3a1a",
+     "headline": {
+      "en": "London Tube pre‑Christmas strikes called off",
+      "it": "Cancellati gli scioperi della Tube pre‑Natale a Londra"
+     },
+     "subheadline": {
+      "en": "Talks between TfL and the RMT led to cancellation of planned walkouts.",
+      "it": "I colloqui tra TfL e il sindacato RMT hanno portato all’annullamento delle camminate programmate."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "BBC News · London",
+       "url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo"
+      },
+      {
+       "name": "The Independent · Business",
+       "url": "https://www.independent.co.uk/news/business/london-underground-transport-acas-londoners-alan-jones-b3103350.html"
+      },
+      {
+       "name": "The Independent · UK",
+       "url": "https://www.independent.co.uk/news/uk/home-news/london-tube-strikes-this-week-december-cancelled-b3103537.html"
+      },
+      {
+       "name": "The Standard · London",
+       "url": "https://www.standard.co.uk/news/london/tube-strikes-rmt-call-off-london-underground-christmas-b1309206.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "milan-cortina": {
    "label": {
@@ -1312,7 +1372,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1320,7 +1380,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   }
  }
 }
