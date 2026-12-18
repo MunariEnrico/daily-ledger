@@ -105,9 +105,35 @@
        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-piatta-con-leuropa-debole-bene-stm-4_0e14f303-c5a5-4de2-8ef2-2167fa8f0750.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-18",
+     "story_id": "se59b77798e",
+     "headline": {
+      "en": "ECB lifts benchmark rate to 2.75% and raises inflation outlook",
+      "it": "ECB alza il tasso di riferimento a 2,75% e innalza le previsioni inflazionistiche"
+     },
+     "subheadline": {
+      "en": "Decision follows an energy shock linked to the Iran‑US conflict.",
+      "it": "La decisione segue uno shock energetico legato al conflitto Iran‑USA."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Le Monde in English · Economy",
+       "url": "https://www.lemonde.fr/en/international/article/2026/12/17/european-central-bank-raises-interest-rates-again-amid-persistent-energy-shock_6806330_4.html"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "fed-rates": {
    "label": {
@@ -138,7 +164,7 @@
      ]
     }
    ],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "boe-rates": {
    "label": {
@@ -205,9 +231,43 @@
        "url": "https://www.mylondon.news/news/east-london-news/wania-islam-murder-body-found-35000775"
       }
      ]
+    },
+    {
+     "date": "2026-12-18",
+     "story_id": "s35d07a61c2",
+     "headline": {
+      "en": "BoE keeps Bank Rate at 4% as MPC votes 5‑4",
+      "it": "La BoE mantiene il tasso al 4% con voto 5‑4"
+     },
+     "subheadline": {
+      "en": "The committee also published provisional dates for its 2028 meetings.",
+      "it": "Il comitato ha anche pubblicato le date provvisorie per le riunioni del 2028."
+     },
+     "next": {
+      "en": [
+       "The next MPC summary and minutes are scheduled for Thursday 3 February 2028."
+      ],
+      "it": [
+       "Il prossimo riepilogo e verbale del MPC è previsto per giovedì 3 febbraio 2028."
+      ]
+     },
+     "sources": [
+      {
+       "name": "Bank of England",
+       "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028"
+      },
+      {
+       "name": "Bank of England",
+       "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026"
+      },
+      {
+       "name": "Bank of England",
+       "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "italy-budget": {
    "label": {
@@ -644,7 +704,7 @@
      ]
     }
    ],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "uk-budget": {
    "label": {
@@ -652,7 +712,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "us-tariffs": {
    "label": {
@@ -713,7 +773,7 @@
      ]
     }
    ],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "italy-inflation": {
    "label": {
@@ -778,7 +838,7 @@
      ]
     }
    ],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "venice-access-fee": {
    "label": {
@@ -786,7 +846,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "venice-mose": {
    "label": {
@@ -794,7 +854,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "lux-housing": {
    "label": {
@@ -1053,7 +1113,7 @@
      ]
     }
    ],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "nyc-housing": {
    "label": {
@@ -1061,7 +1121,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "london-transport": {
    "label": {
@@ -1364,7 +1424,7 @@
      ]
     }
    ],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "milan-cortina": {
    "label": {
@@ -1372,7 +1432,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1380,7 +1440,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   }
  }
 }
