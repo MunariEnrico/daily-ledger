@@ -133,7 +133,7 @@
      ]
     }
    ],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "fed-rates": {
    "label": {
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "boe-rates": {
    "label": {
@@ -267,7 +267,7 @@
      ]
     }
    ],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "italy-budget": {
    "label": {
@@ -702,9 +702,47 @@
        "url": "https://www.ilmessaggero.it/economia/news/idroelettrico_sindacati_le_regioni_stralciare_la_norma_prelievo_di_energia-9932019.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-20",
+     "story_id": "s94409ee2e2",
+     "headline": {
+      "en": "Budget commission gives green light to 2027 budget and experimental Quota 64",
+      "it": "Commissione Bilancio dà via libera alla manovra 2027 e alla Quota 64 sperimentale"
+     },
+     "subheadline": {
+      "en": "A 17‑hour session approved the budget and the pension reform measure.",
+      "it": "La sessione di 17 ore ha approvato il bilancio e la misura pensionistica sperimentale."
+     },
+     "next": {
+      "en": [
+       "The Senate must examine the budget before 29 dicembre."
+      ],
+      "it": [
+       "Il Senato deve esaminare la manovra prima del 29 dicembre."
+      ]
+     },
+     "sources": [
+      {
+       "name": "Corriere della Sera Economia",
+       "url": "https://www.corriere.it/economia/aziende/26_dicembre_20/manovra-2027-novita-8fc323d8-60a0-48eb-871f-138536c99xlk.shtml"
+      },
+      {
+       "name": "Domani",
+       "url": "https://www.editorialedomani.it/politica/italia/via-libera-in-commissione-alla-manovra-dopo-una-maratona-di-17-ore-wp7zpfog"
+      },
+      {
+       "name": "Il Gazzettino Economia",
+       "url": "https://www.ilgazzettino.it/economia/news/manovra_quota_64_cosa_cambia-9961247.html"
+      },
+      {
+       "name": "RaiNews",
+       "url": "https://www.rainews.it/articoli/ultimora/manovra-via-libera-a-pensioni-a-quota-64-9b27a266-1994-42a4-8398-9f4f950a620f.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "uk-budget": {
    "label": {
@@ -712,7 +750,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "us-tariffs": {
    "label": {
@@ -773,7 +811,7 @@
      ]
     }
    ],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "italy-inflation": {
    "label": {
@@ -838,7 +876,7 @@
      ]
     }
    ],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "venice-access-fee": {
    "label": {
@@ -846,7 +884,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "venice-mose": {
    "label": {
@@ -854,7 +892,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "lux-housing": {
    "label": {
@@ -1111,9 +1149,31 @@
        "url": "https://today.rtl.lu/news/luxembourg/national-issues-to-remain-subject-of-trade-union-cooperation-668287075"
       }
      ]
+    },
+    {
+     "date": "2026-12-20",
+     "story_id": "s276d5bfc4c",
+     "headline": {
+      "en": "New senior home opens in Habscht to ease housing shortage",
+      "it": "Nuovo casa di riposo apre a Habscht per colmare carenza abitativa"
+     },
+     "subheadline": {
+      "en": "The facility is already half full, letting residents stay locally.",
+      "it": "L’edificio è già a metà occupato, consentendo ai residenti di restare in zona."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Luxemburger Wort",
+       "url": "https://www.wort.lu/luxemburg/sueden/vom-fussballfeld-zum-seniorenheim-neubau-fuellt-luecke-im-westen/166367196.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "nyc-housing": {
    "label": {
@@ -1121,7 +1181,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "london-transport": {
    "label": {
@@ -1424,7 +1484,7 @@
      ]
     }
    ],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "milan-cortina": {
    "label": {
@@ -1432,7 +1492,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1440,7 +1500,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   }
  }
 }
