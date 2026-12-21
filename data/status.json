@@ -1,13 +1,13 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "state": "published",
  "run": {
-  "started_at": "2026-12-20T09:41:48Z",
-  "finished_at": "2026-12-20T09:52:15Z",
-  "seconds": 627.5,
+  "started_at": "2026-12-21T11:06:02Z",
+  "finished_at": "2026-12-21T11:17:36Z",
+  "seconds": 694.1,
   "sources": {
    "checked": 209,
-   "ok": 171,
+   "ok": 174,
    "failed": [
     "euronews_business",
     "guardian_business",
@@ -40,12 +40,9 @@
     "guardian_venice",
     "guardian_world",
     "huffpost",
-    "independent_business",
-    "lavoce",
     "lequotidien",
     "libero",
     "siliconlux",
-    "statec",
     "ytali"
    ],
    "failures": {
@@ -80,54 +77,51 @@
     "guardian_venice": "HTTP 403",
     "guardian_world": "HTTP 403",
     "huffpost": "HTTP 406",
-    "independent_business": "feed parsed but contained no usable entries",
-    "lavoce": "ConnectTimeout: HTTPSConnectionPool(host='www.lavoce.info', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lavoce.in",
     "lequotidien": "HTTP 404",
     "libero": "HTTP 404",
     "siliconlux": "HTTP 520",
-    "statec": "HTTP 400",
     "ytali": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
    }
   },
   "items": {
-   "retrieved": 6106,
-   "fresh": 1733,
+   "retrieved": 6085,
+   "fresh": 1898,
    "dropped": {
-    "low_value": 20,
-    "too_old": 4321,
-    "date_missing": 16,
-    "opinion": 6
+    "low_value": 37,
+    "too_old": 4120,
+    "date_missing": 13,
+    "opinion": 7
    },
    "calendar": 10
   },
   "lookback_hours": 30,
-  "clusters": 1157,
-  "candidates_planned": 171,
-  "candidates_with_evidence": 171,
+  "clusters": 1256,
+  "candidates_planned": 179,
+  "candidates_with_evidence": 179,
   "stories": {
-   "articles": 12,
-   "briefs": 159,
+   "articles": 15,
+   "briefs": 164,
    "analyses": 0
   },
   "verification": {
-   "drafts": 25,
-   "published_articles": 12,
-   "fallback_briefs": 159,
+   "drafts": 27,
+   "published_articles": 15,
+   "fallback_briefs": 164,
    "repairs": 23,
-   "language_regenerations": 3,
-   "unsupported_claims_detected": 131,
-   "unsupported_claims_blocked": 59,
-   "attribution_failures": 4,
-   "numerical_inconsistencies": 51,
-   "validation_failures": 39,
+   "language_regenerations": 4,
+   "unsupported_claims_detected": 117,
+   "unsupported_claims_blocked": 47,
+   "attribution_failures": 9,
+   "numerical_inconsistencies": 42,
+   "validation_failures": 38,
    "llm_errors": 0
   },
   "llm": {
    "calls": 140,
-   "failures": 14,
+   "failures": 12,
    "by_model": {
-    "groq:openai/gpt-oss-120b": 37,
-    "groq:openai/gpt-oss-20b": 14
+    "groq:openai/gpt-oss-120b": 41,
+    "groq:openai/gpt-oss-20b": 12
    },
    "circuit_open": false,
    "providers": [
@@ -158,8 +152,8 @@
   "market_errors": [],
   "errors": []
  },
- "updated_at": "2026-12-20T09:52:15Z",
- "last_published": "2026-12-20T09:52:15Z",
+ "updated_at": "2026-12-21T11:17:36Z",
+ "last_published": "2026-12-21T11:17:36Z",
  "late": true,
  "email": {
   "state": "disabled",
