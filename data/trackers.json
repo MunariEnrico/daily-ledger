@@ -133,7 +133,7 @@
      ]
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "fed-rates": {
    "label": {
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "boe-rates": {
    "label": {
@@ -267,7 +267,7 @@
      ]
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "italy-budget": {
    "label": {
@@ -792,9 +792,31 @@
        "url": "https://tg24.sky.it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta"
       }
      ]
+    },
+    {
+     "date": "2026-12-23",
+     "story_id": "s679f99676e",
+     "headline": {
+      "en": "Lombardy approves €30 billion budget amid clash with government",
+      "it": "La Lombardia approva un bilancio da 30 miliardi di euro contro il governo"
+     },
+     "subheadline": {
+      "en": "Regional council backs the plan, citing health, transport and housing spending.",
+      "it": "Il consiglio regionale sostiene il piano, con spese per sanità, trasporti e casa."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Corriere della Sera Milano",
+       "url": "https://milano.corriere.it/notizie/cronaca/26_dicembre_22/regione-lombardia-contesta-il-governo-e-approva-il-bilancio-si-alla-manovra-da-30-miliardi-di-euro-e9317e1e-4443-4566-910f-697b72d1cxlk.shtml"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "uk-budget": {
    "label": {
@@ -802,7 +824,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "us-tariffs": {
    "label": {
@@ -863,7 +885,7 @@
      ]
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "italy-inflation": {
    "label": {
@@ -928,7 +950,7 @@
      ]
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "venice-access-fee": {
    "label": {
@@ -936,7 +958,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "venice-mose": {
    "label": {
@@ -944,7 +966,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "lux-housing": {
    "label": {
@@ -1225,7 +1247,7 @@
      ]
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "nyc-housing": {
    "label": {
@@ -1233,7 +1255,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "london-transport": {
    "label": {
@@ -1534,9 +1556,35 @@
        "url": "https://www.standard.co.uk/news/london/tube-strikes-rmt-call-off-london-underground-christmas-b1309206.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-23",
+     "story_id": "sfb5beb94c4",
+     "headline": {
+      "en": "Piccadilly line to shut for New Year’s Eve strike",
+      "it": "Linea Piccadilly chiusa per sciopero di New Year's Eve"
+     },
+     "subheadline": {
+      "en": "Control‑room staff plan a 24‑hour walkout on New Year’s Eve.",
+      "it": "Il personale di control‑room prevede una marcia di 24 ore nella vigilia di New Year's Eve."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "BBC News · London",
+       "url": "https://www.bbc.co.uk/news/articles/cwkggn72rrv0o"
+      },
+      {
+       "name": "City A.M.",
+       "url": "https://www.cityam.com/new-years-eve-tube-strike-set-to-blight-londons-big-night-out/"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "milan-cortina": {
    "label": {
@@ -1544,7 +1592,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1552,7 +1600,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   }
  }
 }
