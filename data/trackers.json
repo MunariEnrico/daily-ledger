@@ -133,7 +133,7 @@
      ]
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "fed-rates": {
    "label": {
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "boe-rates": {
    "label": {
@@ -267,7 +267,7 @@
      ]
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "italy-budget": {
    "label": {
@@ -814,9 +814,39 @@
        "url": "https://milano.corriere.it/notizie/cronaca/26_dicembre_22/regione-lombardia-contesta-il-governo-e-approva-il-bilancio-si-alla-manovra-da-30-miliardi-di-euro-e9317e1e-4443-4566-910f-697b72d1cxlk.shtml"
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "story_id": "s70fdb948da",
+     "headline": {
+      "en": "Turin protest demands fair treatment for 330 Mirafiori temps",
+      "it": "Torino protesta per i 330 interinali di Mirafiori"
+     },
+     "subheadline": {
+      "en": "Workers march and send an open letter to Stellantis leadership and the prime minister.",
+      "it": "I lavoratori marciano e inviano una lettera aperta alla dirigenza Stellantis e al premier."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Corriere della Sera Economia",
+       "url": "https://torino.corriere.it/notizie/cronaca/26_dicembre_24/mirafiori-fiaccolata-a-torino-contro-stellantis-330-interinali-non-sono-merce-da-saldo-l-appello-a-meloni-del-sindaco-lo-russo-e-b9423759-270a-410c-8466-4fa3e13f3xlk.shtml"
+      },
+      {
+       "name": "la Repubblica Economia",
+       "url": "https://www.repubblica.it/economia/2026/12/24/news/manovra_senza_soldi_auto_fiaccolata_torino_mirafiori_elkann_meloni_urso-425823013/"
+      },
+      {
+       "name": "ANSA Economia",
+       "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/cirio-il-futuro-di-mirafiori-sara-al-centro-del-tavolo-automotive-del-22-gennaio_87403dc8-6b60-487d-bab7-9d91ddc398c9.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "uk-budget": {
    "label": {
@@ -824,7 +854,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "us-tariffs": {
    "label": {
@@ -885,7 +915,7 @@
      ]
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "italy-inflation": {
    "label": {
@@ -950,7 +980,7 @@
      ]
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "venice-access-fee": {
    "label": {
@@ -958,7 +988,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "venice-mose": {
    "label": {
@@ -966,7 +996,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "lux-housing": {
    "label": {
@@ -1247,7 +1277,7 @@
      ]
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "nyc-housing": {
    "label": {
@@ -1255,7 +1285,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "london-transport": {
    "label": {
@@ -1582,9 +1612,31 @@
        "url": "https://www.cityam.com/new-years-eve-tube-strike-set-to-blight-londons-big-night-out/"
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "story_id": "saf11e6e77a",
+     "headline": {
+      "en": "London New Year’s Eve events may face Tube strike disruption",
+      "it": "Eventi di New Year’s Eve a Londra potrebbero subire l’interruzione della metropolitana"
+     },
+     "subheadline": {
+      "en": "Parties, theatre shows and fireworks could be affected, the headline reports.",
+      "it": "Feste, spettacoli teatrali e fuochi d’artificio potrebbero essere colpiti, secondo il titolo."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "The Standard · London",
+       "url": "https://www.standard.co.uk/news/london/new-years-eve-tube-strike-tssa-events-b1310024.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "milan-cortina": {
    "label": {
@@ -1592,7 +1644,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1600,7 +1652,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   }
  }
 }
