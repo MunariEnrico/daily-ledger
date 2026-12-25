@@ -133,7 +133,7 @@
      ]
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "fed-rates": {
    "label": {
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "boe-rates": {
    "label": {
@@ -267,7 +267,7 @@
      ]
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "italy-budget": {
    "label": {
@@ -844,9 +844,31 @@
        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/cirio-il-futuro-di-mirafiori-sara-al-centro-del-tavolo-automotive-del-22-gennaio_87403dc8-6b60-487d-bab7-9d91ddc398c9.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "story_id": "sc703315f3b",
+     "headline": {
+      "en": "Veneto, Piemonte, Lombardia to share €10 million over two years",
+      "it": "Veneto, Piemonte e Lombardia condivideranno 10 milioni di euro in due anni"
+     },
+     "subheadline": {
+      "en": "The national budget allocation for combating municipal flight is shrinking.",
+      "it": "Il stanziamento nazionale per contrastare la fuga dei Comuni si sta riducendo."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Il Gazzettino Venezia",
+       "url": "https://www.ilgazzettino.it/nordest/primopiano/veneto_addio_manovra_fondi-9970640.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "uk-budget": {
    "label": {
@@ -854,7 +876,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "us-tariffs": {
    "label": {
@@ -915,7 +937,7 @@
      ]
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "italy-inflation": {
    "label": {
@@ -980,7 +1002,7 @@
      ]
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "venice-access-fee": {
    "label": {
@@ -988,7 +1010,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "venice-mose": {
    "label": {
@@ -996,7 +1018,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "lux-housing": {
    "label": {
@@ -1277,7 +1299,7 @@
      ]
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "nyc-housing": {
    "label": {
@@ -1285,7 +1307,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "london-transport": {
    "label": {
@@ -1636,7 +1658,7 @@
      ]
     }
    ],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "milan-cortina": {
    "label": {
@@ -1644,7 +1666,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1652,7 +1674,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   }
  }
 }
