@@ -133,7 +133,7 @@
      ]
     }
    ],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "fed-rates": {
    "label": {
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "boe-rates": {
    "label": {
@@ -267,7 +267,7 @@
      ]
     }
    ],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "italy-budget": {
    "label": {
@@ -868,7 +868,7 @@
      ]
     }
    ],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "uk-budget": {
    "label": {
@@ -876,7 +876,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "us-tariffs": {
    "label": {
@@ -937,7 +937,7 @@
      ]
     }
    ],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "italy-inflation": {
    "label": {
@@ -1002,7 +1002,7 @@
      ]
     }
    ],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "venice-access-fee": {
    "label": {
@@ -1010,7 +1010,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "venice-mose": {
    "label": {
@@ -1018,7 +1018,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "lux-housing": {
    "label": {
@@ -1299,7 +1299,7 @@
      ]
     }
    ],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "nyc-housing": {
    "label": {
@@ -1307,7 +1307,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "london-transport": {
    "label": {
@@ -1656,9 +1656,35 @@
        "url": "https://www.standard.co.uk/news/london/new-years-eve-tube-strike-tssa-events-b1310024.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-26",
+     "story_id": "s113a0f8692",
+     "headline": {
+      "en": "London Tube noise may threaten commuters’ hearing",
+      "it": "Il rumore della metropolitana di Londra può minacciare l’udito dei pendolari"
+     },
+     "subheadline": {
+      "en": "Experts warn of risk while TfL rolls out real‑time screens at a busy interchange.",
+      "it": "Gli esperti avvertono del rischio mentre TfL installa schermi in tempo reale in un importante snodo."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Financial Times · Companies",
+       "url": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda?syn-25a6b1a6=1"
+      },
+      {
+       "name": "MyLondon",
+       "url": "https://www.mylondon.news/news/transport/london-underground-station-new-real-35101882"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "milan-cortina": {
    "label": {
@@ -1666,7 +1692,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1674,7 +1700,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   }
  }
 }
