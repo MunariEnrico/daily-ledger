@@ -133,7 +133,7 @@
      ]
     }
    ],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "fed-rates": {
    "label": {
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "boe-rates": {
    "label": {
@@ -267,7 +267,7 @@
      ]
     }
    ],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "italy-budget": {
    "label": {
@@ -866,9 +866,35 @@
        "url": "https://www.ilgazzettino.it/nordest/primopiano/veneto_addio_manovra_fondi-9970640.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "story_id": "sf33ad8d2da",
+     "headline": {
+      "en": "2027 Budget Law Measures Under Senate Review",
+      "it": "Manovra 2027 in esame al Senato"
+     },
+     "subheadline": {
+      "en": "Key provisions are being examined by the Senate.",
+      "it": "Le misure principali sono sotto revisione al Senato."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Corriere della Sera Roma",
+       "url": "https://roma.corriere.it/notizie/politica/26_dicembre_27/manovra-2027-alfabeto-9c104a72-5b81-4312-9cc9-e41989e38xlk.shtml"
+      },
+      {
+       "name": "Sky TG24",
+       "url": "https://tg24.sky.it/politica/video/2026/12/26/manovra-2027-le-misure-principali-della-legge-di-bilancio-1149835"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "uk-budget": {
    "label": {
@@ -876,7 +902,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "us-tariffs": {
    "label": {
@@ -937,7 +963,7 @@
      ]
     }
    ],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "italy-inflation": {
    "label": {
@@ -1002,7 +1028,7 @@
      ]
     }
    ],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "venice-access-fee": {
    "label": {
@@ -1010,7 +1036,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "venice-mose": {
    "label": {
@@ -1018,7 +1044,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "lux-housing": {
    "label": {
@@ -1297,9 +1323,31 @@
        "url": "https://www.wort.lu/luxemburg/sueden/vom-fussballfeld-zum-seniorenheim-neubau-fuellt-luecke-im-westen/166367196.html"
       }
      ]
+    },
+    {
+     "date": "2026-12-27",
+     "story_id": "s02e0c48876",
+     "headline": {
+      "en": "Yola Savic elected ACEL president, vows housing and aid push",
+      "it": "Yola Savic eletta presidente ACEL, punta su alloggi e aiuti"
+     },
+     "subheadline": {
+      "en": "New leader sets affordable housing and student aid as top goals.",
+      "it": "La nuova leader indica alloggi a prezzi accessibili e aiuti statali come obiettivi principali."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "RTL Today",
+       "url": "https://today.rtl.lu/news/luxembourg/acel-president-sets-sights-on-affordable-housing-and-student-support-463891911"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "nyc-housing": {
    "label": {
@@ -1307,7 +1355,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "london-transport": {
    "label": {
@@ -1684,7 +1732,7 @@
      ]
     }
    ],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "milan-cortina": {
    "label": {
@@ -1692,7 +1740,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1700,7 +1748,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  }
 }
