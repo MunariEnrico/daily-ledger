@@ -1,10 +1,10 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "state": "published",
  "run": {
-  "started_at": "2026-12-28T12:16:26Z",
-  "finished_at": "2026-12-28T12:26:07Z",
-  "seconds": 581.3,
+  "started_at": "2026-12-29T11:31:31Z",
+  "finished_at": "2026-12-29T11:39:38Z",
+  "seconds": 487.3,
   "sources": {
    "checked": 209,
    "ok": 174,
@@ -79,50 +79,49 @@
     "lequotidien": "HTTP 404",
     "libero": "HTTP 404",
     "politico_eu": "HTTP 403",
-    "siliconlux": "HTTP 520",
-    "ytali": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    "siliconlux": "HTTP 202",
+    "ytali": "HTTP 202"
    }
   },
   "items": {
-   "retrieved": 5938,
-   "fresh": 1820,
+   "retrieved": 6080,
+   "fresh": 2219,
    "dropped": {
-    "low_value": 18,
-    "too_old": 4066,
-    "date_missing": 13,
-    "opinion": 10,
-    "date_ambiguous": 1
+    "too_old": 3819,
+    "low_value": 14,
+    "opinion": 7,
+    "date_missing": 11
    },
    "calendar": 10
   },
   "lookback_hours": 30,
-  "clusters": 1255,
-  "candidates_planned": 174,
-  "candidates_with_evidence": 174,
+  "clusters": 1585,
+  "candidates_planned": 193,
+  "candidates_with_evidence": 193,
   "stories": {
-   "articles": 15,
-   "briefs": 159,
+   "articles": 14,
+   "briefs": 179,
    "analyses": 0
   },
   "verification": {
-   "drafts": 27,
-   "published_articles": 15,
-   "fallback_briefs": 159,
-   "repairs": 23,
-   "language_regenerations": 4,
+   "drafts": 29,
+   "published_articles": 14,
+   "fallback_briefs": 179,
+   "repairs": 24,
+   "language_regenerations": 3,
    "unsupported_claims_detected": 98,
-   "unsupported_claims_blocked": 34,
-   "attribution_failures": 6,
-   "numerical_inconsistencies": 54,
-   "validation_failures": 38,
+   "unsupported_claims_blocked": 54,
+   "attribution_failures": 8,
+   "numerical_inconsistencies": 23,
+   "validation_failures": 42,
    "llm_errors": 0
   },
   "llm": {
    "calls": 140,
-   "failures": 13,
+   "failures": 16,
    "by_model": {
-    "groq:openai/gpt-oss-120b": 41,
-    "groq:openai/gpt-oss-20b": 12
+    "groq:openai/gpt-oss-120b": 40,
+    "groq:openai/gpt-oss-20b": 16
    },
    "circuit_open": false,
    "providers": [
@@ -153,8 +152,8 @@
   "market_errors": [],
   "errors": []
  },
- "updated_at": "2026-12-28T12:26:07Z",
- "last_published": "2026-12-28T12:26:07Z",
+ "updated_at": "2026-12-29T11:39:38Z",
+ "last_published": "2026-12-29T11:39:38Z",
  "late": true,
  "email": {
   "state": "disabled",

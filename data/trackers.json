@@ -133,7 +133,7 @@
      ]
     }
    ],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "fed-rates": {
    "label": {
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "boe-rates": {
    "label": {
@@ -267,7 +267,7 @@
      ]
     }
    ],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "italy-budget": {
    "label": {
@@ -918,9 +918,31 @@
        "url": "https://tg24.sky.it/economia/video/2026/12/28/manovra-chi-risparmiera-sullirpef-nel-2027-1149401"
       }
      ]
+    },
+    {
+     "date": "2026-12-29",
+     "story_id": "sd4f9807c6e",
+     "headline": {
+      "en": "Who gains and who loses from the new tax measures",
+      "it": "Chi guadagna e chi perde dalle nuove misure fiscali"
+     },
+     "subheadline": {
+      "en": "The budget plan lists winners and losers among self‑employed, families, income tax, banks and pensions.",
+      "it": "Il programma di bilancio indica vincitori e vinti tra partite IVA, famiglie, Irpef, banche e previdenza."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Corriere della Sera Roma",
+       "url": "https://roma.corriere.it/notizie/politica/26_dicembre_28/partite-iva-famiglie-irpef-banche-e-previdenza-ecco-cosa-sale-e-cosa-scende-nella-manovra-edb8f7cf-c411-4dbd-b3b1-736b80d95xlk.shtml"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "uk-budget": {
    "label": {
@@ -928,7 +950,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "us-tariffs": {
    "label": {
@@ -989,7 +1011,7 @@
      ]
     }
    ],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "italy-inflation": {
    "label": {
@@ -1054,7 +1076,7 @@
      ]
     }
    ],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "venice-access-fee": {
    "label": {
@@ -1062,7 +1084,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "venice-mose": {
    "label": {
@@ -1070,7 +1092,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "lux-housing": {
    "label": {
@@ -1399,7 +1421,7 @@
      ]
     }
    ],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "nyc-housing": {
    "label": {
@@ -1407,7 +1429,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "london-transport": {
    "label": {
@@ -1784,7 +1806,7 @@
      ]
     }
    ],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "milan-cortina": {
    "label": {
@@ -1792,7 +1814,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1800,7 +1822,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   }
  }
 }
