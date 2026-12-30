@@ -1,15 +1,16 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "state": "published",
  "run": {
-  "started_at": "2026-12-29T11:31:31Z",
-  "finished_at": "2026-12-29T11:39:38Z",
-  "seconds": 487.3,
+  "started_at": "2026-12-30T11:10:48Z",
+  "finished_at": "2026-12-30T11:20:27Z",
+  "seconds": 579.2,
   "sources": {
    "checked": 209,
-   "ok": 174,
+   "ok": 168,
    "failed": [
     "euronews_business",
+    "france24_france",
     "guardian_business",
     "guardian_china",
     "guardian_culture",
@@ -39,14 +40,20 @@
     "guardian_us",
     "guardian_venice",
     "guardian_world",
+    "huffpost",
     "lequotidien",
     "libero",
     "politico_eu",
     "siliconlux",
+    "thelocal_de",
+    "thelocal_fr",
+    "thelocal_it",
+    "woxx",
     "ytali"
    ],
    "failures": {
     "euronews_business": "HTTP 406",
+    "france24_france": "HTTP 403",
     "guardian_business": "HTTP 403",
     "guardian_china": "HTTP 403",
     "guardian_culture": "HTTP 403",
@@ -76,52 +83,57 @@
     "guardian_us": "HTTP 403",
     "guardian_venice": "HTTP 403",
     "guardian_world": "HTTP 403",
+    "huffpost": "HTTP 406",
     "lequotidien": "HTTP 404",
     "libero": "HTTP 404",
     "politico_eu": "HTTP 403",
     "siliconlux": "HTTP 202",
+    "thelocal_de": "HTTP 403",
+    "thelocal_fr": "HTTP 403",
+    "thelocal_it": "HTTP 403",
+    "woxx": "HTTP 415",
     "ytali": "HTTP 202"
    }
   },
   "items": {
-   "retrieved": 6080,
-   "fresh": 2219,
+   "retrieved": 5999,
+   "fresh": 2266,
    "dropped": {
-    "too_old": 3819,
-    "low_value": 14,
-    "opinion": 7,
-    "date_missing": 11
+    "low_value": 17,
+    "too_old": 3676,
+    "opinion": 11,
+    "date_missing": 19
    },
    "calendar": 10
   },
   "lookback_hours": 30,
-  "clusters": 1585,
-  "candidates_planned": 193,
-  "candidates_with_evidence": 193,
+  "clusters": 1579,
+  "candidates_planned": 186,
+  "candidates_with_evidence": 186,
   "stories": {
-   "articles": 14,
-   "briefs": 179,
+   "articles": 10,
+   "briefs": 176,
    "analyses": 0
   },
   "verification": {
-   "drafts": 29,
-   "published_articles": 14,
-   "fallback_briefs": 179,
-   "repairs": 24,
-   "language_regenerations": 3,
-   "unsupported_claims_detected": 98,
-   "unsupported_claims_blocked": 54,
-   "attribution_failures": 8,
-   "numerical_inconsistencies": 23,
+   "drafts": 25,
+   "published_articles": 10,
+   "fallback_briefs": 176,
+   "repairs": 22,
+   "language_regenerations": 7,
+   "unsupported_claims_detected": 142,
+   "unsupported_claims_blocked": 68,
+   "attribution_failures": 3,
+   "numerical_inconsistencies": 55,
    "validation_failures": 42,
    "llm_errors": 0
   },
   "llm": {
    "calls": 140,
-   "failures": 16,
+   "failures": 15,
    "by_model": {
-    "groq:openai/gpt-oss-120b": 40,
-    "groq:openai/gpt-oss-20b": 16
+    "groq:openai/gpt-oss-120b": 38,
+    "groq:openai/gpt-oss-20b": 14
    },
    "circuit_open": false,
    "providers": [
@@ -152,8 +164,8 @@
   "market_errors": [],
   "errors": []
  },
- "updated_at": "2026-12-29T11:39:38Z",
- "last_published": "2026-12-29T11:39:38Z",
+ "updated_at": "2026-12-30T11:20:27Z",
+ "last_published": "2026-12-30T11:20:27Z",
  "late": true,
  "email": {
   "state": "disabled",
