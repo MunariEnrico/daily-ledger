@@ -133,7 +133,7 @@
      ]
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "fed-rates": {
    "label": {
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "boe-rates": {
    "label": {
@@ -267,7 +267,7 @@
      ]
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "italy-budget": {
    "label": {
@@ -942,7 +942,7 @@
      ]
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "uk-budget": {
    "label": {
@@ -950,7 +950,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "us-tariffs": {
    "label": {
@@ -1011,7 +1011,7 @@
      ]
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "italy-inflation": {
    "label": {
@@ -1076,7 +1076,7 @@
      ]
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "venice-access-fee": {
    "label": {
@@ -1084,7 +1084,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "venice-mose": {
    "label": {
@@ -1092,7 +1092,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "lux-housing": {
    "label": {
@@ -1419,9 +1419,35 @@
        "url": "https://www.rtl.lu/news/national/yola-savic-nei-presidentin-vun-der-acel-1233490740"
       }
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "story_id": "sefb3feeec3",
+     "headline": {
+      "en": "Luxembourg 2026: Energy, housing, drones and crime dominate headlines",
+      "it": "Lussemburgo 2026: energia, proteste e crimini dominano i titoli"
+     },
+     "subheadline": {
+      "en": "A snapshot of the Grand Duchy's most talked‑about events of the year.",
+      "it": "Una panoramica degli eventi più discussi del Grand Duchy nell'anno."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "RTL Today",
+       "url": "https://today.rtl.lu/news/luxembourg/energy-crisis-housing-protests-drones-drought-and-a-rare-eclipse-shape-luxembourgs-2026-297522211"
+      },
+      {
+       "name": "Luxembourg Times",
+       "url": "https://www.luxtimes.lu/luxembourg/a-year-in-crime-the-cases-that-made-the-luxembourg-headlines-in-2026/166912982.html"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "nyc-housing": {
    "label": {
@@ -1429,7 +1455,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "london-transport": {
    "label": {
@@ -1804,9 +1830,31 @@
        "url": "https://www.mylondon.news/news/transport/london-underground-station-new-real-35101882"
       }
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "story_id": "s5cc153024d",
+     "headline": {
+      "en": "Barnet refuse collectors to strike for ten days over holiday pay",
+      "it": "Raccolta rifiuti a Barnet in sciopero per dieci giorni per paga festiva"
+     },
+     "subheadline": {
+      "en": "Workers plan a ten‑day walkout in the new year amid a pay dispute.",
+      "it": "I lavoratori programmano uno sciopero di dieci giorni nel nuovo anno in una disputa salariale."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "BBC News · London",
+       "url": "https://www.bbc.co.uk/news/articles/cqvggp42mevgo"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "milan-cortina": {
    "label": {
@@ -1814,7 +1862,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1822,7 +1870,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   }
  }
 }
