@@ -1,10 +1,10 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "state": "published",
  "run": {
-  "started_at": "2026-12-31T11:28:42Z",
-  "finished_at": "2026-12-31T11:39:00Z",
-  "seconds": 617.7,
+  "started_at": "2027-01-01T11:43:49Z",
+  "finished_at": "2027-01-01T11:53:08Z",
+  "seconds": 559.0,
   "sources": {
    "checked": 209,
    "ok": 173,
@@ -39,10 +39,10 @@
     "guardian_us",
     "guardian_venice",
     "guardian_world",
-    "istat",
     "lequotidien",
     "libero",
     "politico_eu",
+    "rbi",
     "siliconlux",
     "ytali"
    ],
@@ -77,52 +77,52 @@
     "guardian_us": "HTTP 403",
     "guardian_venice": "HTTP 403",
     "guardian_world": "HTTP 403",
-    "istat": "HTTP 500",
     "lequotidien": "HTTP 404",
     "libero": "HTTP 404",
     "politico_eu": "HTTP 403",
+    "rbi": "feed parsed but contained no usable entries (<unknown>:2:39: not well-formed (invalid token))",
     "siliconlux": "HTTP 520",
     "ytali": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
    }
   },
   "items": {
-   "retrieved": 6174,
-   "fresh": 2299,
+   "retrieved": 6083,
+   "fresh": 1931,
    "dropped": {
-    "too_old": 3812,
+    "too_old": 4102,
+    "low_value": 20,
     "date_missing": 14,
-    "low_value": 32,
-    "opinion": 7
+    "opinion": 6
    },
    "calendar": 10
   },
   "lookback_hours": 30,
-  "clusters": 1591,
-  "candidates_planned": 185,
-  "candidates_with_evidence": 185,
+  "clusters": 1273,
+  "candidates_planned": 177,
+  "candidates_with_evidence": 177,
   "stories": {
-   "articles": 17,
-   "briefs": 168,
+   "articles": 14,
+   "briefs": 163,
    "analyses": 0
   },
   "verification": {
-   "drafts": 29,
-   "published_articles": 17,
-   "fallback_briefs": 168,
-   "repairs": 23,
-   "language_regenerations": 3,
-   "unsupported_claims_detected": 128,
-   "unsupported_claims_blocked": 56,
+   "drafts": 26,
+   "published_articles": 14,
+   "fallback_briefs": 163,
+   "repairs": 22,
+   "language_regenerations": 6,
+   "unsupported_claims_detected": 105,
+   "unsupported_claims_blocked": 44,
    "attribution_failures": 5,
-   "numerical_inconsistencies": 66,
-   "validation_failures": 37,
+   "numerical_inconsistencies": 28,
+   "validation_failures": 39,
    "llm_errors": 0
   },
   "llm": {
    "calls": 140,
    "failures": 14,
    "by_model": {
-    "groq:openai/gpt-oss-120b": 40,
+    "groq:openai/gpt-oss-120b": 39,
     "groq:openai/gpt-oss-20b": 14
    },
    "circuit_open": false,
@@ -150,12 +150,14 @@
    "budget": 140
   },
   "llm_status": "ok",
-  "market_status": "ok",
-  "market_errors": [],
+  "market_status": "partial",
+  "market_errors": [
+   "ust: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily… → 404 "
+  ],
   "errors": []
  },
- "updated_at": "2026-12-31T11:39:00Z",
- "last_published": "2026-12-31T11:39:00Z",
+ "updated_at": "2027-01-01T11:53:09Z",
+ "last_published": "2027-01-01T11:53:09Z",
  "late": true,
  "email": {
   "state": "disabled",

@@ -133,7 +133,7 @@
      ]
     }
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "fed-rates": {
    "label": {
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "boe-rates": {
    "label": {
@@ -267,7 +267,7 @@
      ]
     }
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "italy-budget": {
    "label": {
@@ -942,7 +942,7 @@
      ]
     }
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "uk-budget": {
    "label": {
@@ -950,7 +950,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "us-tariffs": {
    "label": {
@@ -1009,9 +1009,35 @@
        "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "story_id": "sfeec0603fb",
+     "headline": {
+      "en": "US raises tariffs on Canadian cars and parts to 35%",
+      "it": "USA aumenta dazi su auto canadesi al 35 %"
+     },
+     "subheadline": {
+      "en": "President Trump lifts duties from 25% to 35%, prompting Canadian criticism.",
+      "it": "Il presidente Trump eleva le tariffe dal 25 % al 35 %, suscitando critiche canadesi."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "South China Morning Post",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
     }
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "italy-inflation": {
    "label": {
@@ -1076,7 +1102,7 @@
      ]
     }
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "venice-access-fee": {
    "label": {
@@ -1084,7 +1110,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "venice-mose": {
    "label": {
@@ -1092,7 +1118,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "lux-housing": {
    "label": {
@@ -1447,7 +1473,7 @@
      ]
     }
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "nyc-housing": {
    "label": {
@@ -1455,7 +1481,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "london-transport": {
    "label": {
@@ -1854,7 +1880,7 @@
      ]
     }
    ],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "milan-cortina": {
    "label": {
@@ -1862,7 +1888,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1870,7 +1896,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   }
  }
 }
