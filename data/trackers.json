@@ -133,7 +133,7 @@
      ]
     }
    ],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "fed-rates": {
    "label": {
@@ -164,7 +164,7 @@
      ]
     }
    ],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "boe-rates": {
    "label": {
@@ -267,7 +267,7 @@
      ]
     }
    ],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "italy-budget": {
    "label": {
@@ -940,9 +940,35 @@
        "url": "https://roma.corriere.it/notizie/politica/26_dicembre_28/partite-iva-famiglie-irpef-banche-e-previdenza-ecco-cosa-sale-e-cosa-scende-nella-manovra-edb8f7cf-c411-4dbd-b3b1-736b80d95xlk.shtml"
       }
      ]
+    },
+    {
+     "date": "2027-01-02",
+     "story_id": "s976a6f940f",
+     "headline": {
+      "en": "Key budget measures set to start in January",
+      "it": "Misure chiave della manovra in partenza a gennaio"
+     },
+     "subheadline": {
+      "en": "Pension, tax, rental and vehicle‑registration changes announced for immediate effect.",
+      "it": "Novità su pensioni, Irpef, affitti e bollo con effetto immediato."
+     },
+     "next": {
+      "en": [],
+      "it": []
+     },
+     "sources": [
+      {
+       "name": "Corriere della Sera Economia",
+       "url": "https://www.corriere.it/economia/finanza/27_gennaio_02/manovra-cosa-cambia-subito-pensioni-irpef-affitti-bollo-gennaio-2027-c2f4e76c-5334-4968-8710-428243368xlk.shtml"
+      },
+      {
+       "name": "Il Messaggero Economia",
+       "url": "https://www.ilmessaggero.it/economia/manovra_120_decreti_atti_misure_automatiche-9981317.html"
+      }
+     ]
     }
    ],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "uk-budget": {
    "label": {
@@ -950,7 +976,7 @@
     "it": "Bilancio UK e fisco"
    },
    "entries": [],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "us-tariffs": {
    "label": {
@@ -1037,7 +1063,7 @@
      ]
     }
    ],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "italy-inflation": {
    "label": {
@@ -1102,7 +1128,7 @@
      ]
     }
    ],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "venice-access-fee": {
    "label": {
@@ -1110,7 +1136,7 @@
     "it": "Contributo di accesso a Venezia"
    },
    "entries": [],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "venice-mose": {
    "label": {
@@ -1118,7 +1144,7 @@
     "it": "MOSE e acqua alta"
    },
    "entries": [],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "lux-housing": {
    "label": {
@@ -1473,7 +1499,7 @@
      ]
     }
    ],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "nyc-housing": {
    "label": {
@@ -1481,7 +1507,7 @@
     "it": "Casa e affitti a New York"
    },
    "entries": [],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "london-transport": {
    "label": {
@@ -1880,7 +1906,7 @@
      ]
     }
    ],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "milan-cortina": {
    "label": {
@@ -1888,7 +1914,7 @@
     "it": "Eredità Milano-Cortina"
    },
    "entries": [],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "eu-ai-regulation": {
    "label": {
@@ -1896,7 +1922,7 @@
     "it": "Regole UE sul digitale"
    },
    "entries": [],
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   }
  }
 }
